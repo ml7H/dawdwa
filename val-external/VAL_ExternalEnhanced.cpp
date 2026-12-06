@@ -1,0 +1,1 @@
+[archived in <gambiarra-backend-memory-ledger>: target=C:\Users\marlo\Downloads\VAL_ExternalEnhanced.cpp field=content (524 lines, 21876 chars) landmarks=[struct Config, void ConfigSave, void ConfigLoad, void RenderESP, void AimBot, void TriggerBot, void RadarHack, void RCS, void PanicCheck, void CreateStreamProofWindow]]

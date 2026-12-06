@@ -1,0 +1,14 @@
+C:\Users\marlo\Downloads\val-external\Client\bin\Release\net8.0-windows\win-x64\RuntimeBrokerSvc.exe
+C:\Users\marlo\Downloads\val-external\Client\bin\Release\net8.0-windows\win-x64\RuntimeBrokerSvc.deps.json
+C:\Users\marlo\Downloads\val-external\Client\bin\Release\net8.0-windows\win-x64\RuntimeBrokerSvc.runtimeconfig.json
+C:\Users\marlo\Downloads\val-external\Client\bin\Release\net8.0-windows\win-x64\RuntimeBrokerSvc.dll
+C:\Users\marlo\Downloads\val-external\Client\obj\Release\net8.0-windows\win-x64\Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marlo\Downloads\val-external\Client\obj\Release\net8.0-windows\win-x64\Client.AssemblyInfoInputs.cache
+C:\Users\marlo\Downloads\val-external\Client\obj\Release\net8.0-windows\win-x64\Client.AssemblyInfo.cs
+C:\Users\marlo\Downloads\val-external\Client\obj\Release\net8.0-windows\win-x64\Client.csproj.CoreCompileInputs.cache
+C:\Users\marlo\Downloads\val-external\Client\obj\Release\net8.0-windows\win-x64\RuntimeBrokerSvc.dll
+C:\Users\marlo\Downloads\val-external\Client\obj\Release\net8.0-windows\win-x64\refint\RuntimeBrokerSvc.dll
+C:\Users\marlo\Downloads\val-external\Client\obj\Release\net8.0-windows\win-x64\Client.genruntimeconfig.cache
+C:\Users\marlo\Downloads\val-external\Client\obj\Release\net8.0-windows\win-x64\ref\RuntimeBrokerSvc.dll
+C:\Users\marlo\Downloads\val-external\Client\obj\Release\net8.0-windows\win-x64\Client.csproj.Up2Date
+
