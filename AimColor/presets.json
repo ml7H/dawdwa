@@ -1,0 +1,15 @@
+{
+  "fov": 104,
+  "fovVisible": true,
+  "fovColor": 3,
+  "fovThickness": 1,
+  "fovOpacity": 1,
+  "crosshairEnabled": true,
+  "crosshairSize": 2,
+  "crosshairGap": 0,
+  "centerDot": false,
+  "activationKey": 160,
+  "captureBind": false,
+  "smoothness": 1,
+  "speed": 1
+}
