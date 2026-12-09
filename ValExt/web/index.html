@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VALEXT // INFERNO</title>
+<style>
+:root{
+  --bg:#07070a; --bg2:#0c0c11; --line:#1e1e26; --line2:#2b2b36;
+  --red:#ff2a2a; --red2:#ff5c3b; --amber:#ffb347;
+  --txt:#e9e9f0; --dim:#7c7c8c; --ok:#42d97b;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  background:
+    radial-gradient(1100px 620px at 50% -12%, #2a0808 0%, transparent 62%),
+    radial-gradient(760px 460px at 92% 112%, #1a0505 0%, transparent 60%),
+    var(--bg);
+  color:var(--txt);
+  font:13px/1.5 "Cascadia Mono",Consolas,monospace;
+  overflow:hidden;
+}
+body::after{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:9;
+  background:repeating-linear-gradient(180deg,rgba(255,255,255,.022) 0 1px,transparent 1px 3px);
+  mix-blend-mode:overlay;
+}
+
+/* ---------- BOOT ---------- */
+#boot{
+  position:fixed;inset:0;z-index:100;display:grid;place-content:center;justify-items:center;
+  background:radial-gradient(700px 500px at 50% 45%, #1c0505 0%, #07070a 70%);
+  transition:opacity .7s ease,transform .7s ease;
+}
+#boot.out{opacity:0;transform:scale(1.08);pointer-events:none}
+.demon{width:230px;height:230px;filter:drop-shadow(0 0 34px rgba(255,42,42,.45));animation:shake .18s steps(2) 14}
+@keyframes shake{0%{transform:translate(0,0)}50%{transform:translate(2px,-2px)}100%{transform:translate(-2px,1px)}}
+.mouth{transform-origin:100px 128px;animation:jaw .42s ease-in-out infinite alternate}
+@keyframes jaw{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+.eyes circle{animation:blink 2.6s infinite}
+@keyframes blink{0%,92%,100%{opacity:.18}95%{opacity:.85}}
+.teeth{animation:jaw .42s ease-in-out infinite alternate;transform-origin:100px 128px}
+
+.boottext{
+  margin-top:18px;font-size:20px;letter-spacing:.42em;text-transform:uppercase;
+  color:#fff;text-shadow:0 0 18px rgba(255,42,42,.85),0 0 46px rgba(255,42,42,.4);
+  min-height:30px;
+}
+.cur{color:var(--red);animation:cb .8s steps(1) infinite;font-style:normal}
+@keyframes cb{50%{opacity:0}}
+.bar{width:320px;height:3px;background:#1a1013;margin-top:20px;overflow:hidden;border-radius:2px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#7a0d0d,var(--red),var(--amber));transition:width .35s ease}
+.bootsub{margin-top:12px;font-size:10.5px;letter-spacing:.3em;color:#6d5b5b;text-transform:uppercase}
+.ember{position:fixed;bottom:-14px;width:3px;height:3px;border-radius:50%;background:var(--red);filter:blur(.4px);opacity:0;animation:rise linear infinite}
+@keyframes rise{0%{opacity:0;transform:translateY(0) scale(.5)}12%{opacity:.9}100%{opacity:0;transform:translateY(-102vh) translateX(var(--dx)) scale(1.4)}}
+
+/* ---------- APP ---------- */
+#app{height:100%;display:grid;grid-template-rows:56px 1fr;opacity:0;transition:opacity .55s ease}
+#app.in{opacity:1}
+header{
+  display:flex;align-items:center;gap:14px;padding:0 20px;
+  border-bottom:1px solid var(--line);
+  background:linear-gradient(180deg,#100a0b,#0a0a0e);
+}
+.brand{display:flex;align-items:center;gap:11px}
+.sigil{
+  width:26px;height:26px;border-radius:7px;display:grid;place-content:center;
+  background:linear-gradient(150deg,#ff2a2a,#8c0b0b);color:#fff;font-weight:700;font-size:13px;
+  box-shadow:0 0 20px rgba(255,42,42,.45);
+}
+.brand h1{font-size:14px;letter-spacing:.34em;font-weight:600}
+.brand small{display:block;font-size:9px;letter-spacing:.3em;color:var(--dim);font-weight:400}
+.spacer{flex:1}
+.pill{
+  display:flex;align-items:center;gap:7px;padding:5px 11px;border:1px solid var(--line2);
+  border-radius:999px;font-size:10.5px;letter-spacing:.14em;color:var(--dim);text-transform:uppercase;
+}
+.dot{width:6px;height:6px;border-radius:50%;background:#4a4a55}
+.dot.on{background:var(--ok);box-shadow:0 0 9px var(--ok)}
+.dot.bad{background:var(--red);box-shadow:0 0 9px var(--red)}
+
+main{display:grid;grid-template-columns:190px 1fr 260px;overflow:hidden}
+nav{border-right:1px solid var(--line);padding:16px 10px;display:flex;flex-direction:column;gap:5px;background:#08080c}
+nav button{
+  text-align:left;padding:10px 12px;border:0;border-radius:8px;background:transparent;color:var(--dim);
+  font:inherit;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;
+  border-left:2px solid transparent;transition:.15s;
+}
+nav button:hover{background:#111116;color:var(--txt)}
+nav button.sel{background:linear-gradient(90deg,rgba(255,42,42,.14),transparent);color:#fff;border-left-color:var(--red)}
+nav .foot{margin-top:auto;font-size:9.5px;color:#4d4d5a;letter-spacing:.14em;line-height:1.7}
+
+section.panel{padding:22px 26px;overflow:auto;display:none}
+section.panel.sel{display:block}
+h2{font-size:11px;letter-spacing:.3em;color:var(--red);text-transform:uppercase;margin-bottom:18px;font-weight:600}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.row{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#0b0b10;
+}
+.row:hover{border-color:var(--line2)}
+.row label{font-size:11.5px;letter-spacing:.06em;color:#c3c3cf}
+.row .hint{display:block;font-size:9.5px;color:#5d5d6a;letter-spacing:.05em;margin-top:2px}
+.slider{grid-column:1/-1;display:block;padding:13px 15px;border:1px solid var(--line);border-radius:10px;background:#0b0b10}
+.slider .top{display:flex;justify-content:space-between;font-size:11.5px;color:#c3c3cf;margin-bottom:9px}
+.slider .top b{color:var(--red2);font-weight:600}
+input[type=range]{width:100%;-webkit-appearance:none;height:3px;border-radius:2px;background:#20202a;outline:0}
+input[type=range]::-webkit-slider-thumb{
+  -webkit-appearance:none;width:13px;height:13px;border-radius:50%;
+  background:linear-gradient(160deg,#fff,#ff6a4a);box-shadow:0 0 12px rgba(255,42,42,.8);cursor:pointer;
+}
+.sw{position:relative;width:40px;height:21px;border-radius:999px;background:#20202a;cursor:pointer;transition:.2s;flex:0 0 auto}
+.sw::after{content:"";position:absolute;top:2.5px;left:2.5px;width:16px;height:16px;border-radius:50%;background:#6b6b78;transition:.2s}
+.sw.on{background:linear-gradient(90deg,#8c0b0b,#ff2a2a)}
+.sw.on::after{left:21.5px;background:#fff;box-shadow:0 0 10px #fff}
+select{
+  background:#15151c;color:var(--txt);border:1px solid var(--line2);border-radius:7px;
+  padding:6px 9px;font:inherit;font-size:11.5px;outline:0;
+}
+aside{border-left:1px solid var(--line);padding:18px;background:#08080c;overflow:auto}
+aside h3{font-size:9.5px;letter-spacing:.3em;color:#5d5d6a;text-transform:uppercase;margin:0 0 10px}
+.kv{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #131319;font-size:11px}
+.kv span:first-child{color:var(--dim)}
+.kv span:last-child{color:var(--txt)}
+.mono-box{
+  margin-top:16px;padding:11px;border:1px solid var(--line);border-radius:9px;background:#0b0b10;
+  font-size:10px;color:#6a6a78;line-height:1.8;letter-spacing:.04em;
+}
+.mono-box b{color:var(--red2);font-weight:500}
+::-webkit-scrollbar{width:9px}
+::-webkit-scrollbar-track{background:#08080c}
+::-webkit-scrollbar-thumb{background:#22222c;border-radius:9px}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+
+<div id="boot">
+  <svg class="demon" viewBox="0 0 200 200">
+    <defs>
+      <radialGradient id="g1"><stop offset="0" stop-color="#ff2a2a" stop-opacity=".85"/><stop offset="1" stop-color="#ff2a2a" stop-opacity="0"/></radialGradient>
+      <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0d0d"/><stop offset="1" stop-color="#8c1414"/></linearGradient>
+      <filter id="bl"><feGaussianBlur stdDeviation="5"/></filter>
+    </defs>
+    <circle cx="100" cy="108" r="78" fill="url(#g1)"/>
+    <path d="M42 72C26 42 31 20 19 6c26 8 37 29 43 47z" fill="url(#g2)"/>
+    <path d="M158 72c16-30 11-52 23-66-26 8-37 29-43 47z" fill="url(#g2)"/>
+    <path d="M100 44c41 0 62 26 62 62 0 36-26 57-62 57s-62-21-62-57c0-36 21-62 62-62z" fill="#170808" stroke="#3d1010" stroke-width="2"/>
+    <g class="eyes">
+      <ellipse cx="71" cy="94" rx="15" ry="9.5" fill="#ff3b1f" filter="url(#bl)"/>
+      <ellipse cx="129" cy="94" rx="15" ry="9.5" fill="#ff3b1f" filter="url(#bl)"/>
+      <ellipse cx="71" cy="94" rx="6.5" ry="5" fill="#fff0cf"/>
+      <ellipse cx="129" cy="94" rx="6.5" ry="5" fill="#fff0cf"/>
+    </g>
+    <path class="mouth" d="M60 126q40-17 80 0-40 40-80 0z" fill="#080000" stroke="#5c1515" stroke-width="1.5"/>
+    <path class="teeth" d="M64 127l8 13 8-13 8 14 8-14 8 14 8-14 8 13 8-13" fill="none" stroke="#e8d9c2" stroke-width="2.6" stroke-linejoin="round"/>
+  </svg>
+  <div class="boottext"><span id="tw"></span><i class="cur">_</i></div>
+  <div class="bar"><i id="fill"></i></div>
+  <div class="bootsub" id="sub">abrindo os portoes</div>
+</div>
+
+<div id="app">
+  <header>
+    <div class="brand">
+      <div class="sigil">V</div>
+      <div><h1>VALEXT</h1><small>external // inferno build</small></div>
+    </div>
+    <div class="spacer"></div>
+    <div class="pill"><i class="dot" id="dProc"></i><span id="tProc">processo</span></div>
+    <div class="pill"><i class="dot" id="dIn"></i><span id="tIn">input</span></div>
+  </header>
+
+  <main>
+    <nav>
+      <button class="sel" data-t="aim">Mira</button>
+      <button data-t="esp">ESP</button>
+      <button data-t="input">Input</button>
+      <button data-t="info">Sobre</button>
+      <div class="foot">INSERT overlay<br>END encerra</div>
+    </nav>
+
+    <section class="panel sel" id="p-aim">
+      <h2>Controle de mira</h2>
+      <div class="grid">
+        <div class="row"><label>Mira ativa<span class="hint">master switch</span></label><div class="sw" data-b="aimEnabled"></div></div>
+        <div class="row"><label>Ignorar aliados<span class="hint">team check</span></label><div class="sw" data-b="aimTeamCheck"></div></div>
+        <div class="row"><label>Osso alvo</label>
+          <select data-i="aimBone"><option value="0">Cabeça</option><option value="1">Pescoço</option><option value="2">Peito</option></select>
+        </div>
+        <div class="row"><label>Modo<span class="hint">toggle / hold</span></label><div class="sw" data-b="toggleMode"></div></div>
+        <div class="slider"><div class="top"><span>Campo de mira</span><b id="v-aimFov"></b></div><input type="range" data-f="aimFov" min="20" max="500" step="5"></div>
+        <div class="slider"><div class="top"><span>Suavização</span><b id="v-smoothness"></b></div><input type="range" data-f="smoothness" min="0.6" max="10" step="0.1"></div>
+        <div class="slider"><div class="top"><span>Reação (ms)</span><b id="v-reactionMs"></b></div><input type="range" data-f="reactionMs" min="0" max="200" step="5"></div>
+        <div class="slider"><div class="top"><span>Tremor</span><b id="v-jitter"></b></div><input type="range" data-f="jitter" min="0" max="1.5" step="0.05"></div>
+        <div class="slider"><div class="top"><span>Overshoot</span><b id="v-overshoot"></b></div><input type="range" data-f="overshoot" min="0.55" max="1" step="0.01"></div>
+        <div class="slider"><div class="top"><span>Tempo de flick (s)</span><b id="v-flickTime"></b></div><input type="range" data-f="flickTime" min="0.05" max="0.4" step="0.01"></div>
+        <div class="slider"><div class="top"><span>Sensibilidade</span><b id="v-sensitivity"></b></div><input type="range" data-f="sensitivity" min="0.1" max="5" step="0.05"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="p-esp">
+      <h2>Visualização</h2>
+      <div class="grid">
+        <div class="row"><label>ESP ativo<span class="hint">master switch</span></label><div class="sw" data-b="espEnabled"></div></div>
+        <div class="row"><label>Caixa</label><div class="sw" data-b="espBox"></div></div>
+        <div class="row"><label>Vida</label><div class="sw" data-b="espHealth"></div></div>
+        <div class="row"><label>Nome</label><div class="sw" data-b="espNames"></div></div>
+        <div class="row"><label>Distância</label><div class="sw" data-b="espDistance"></div></div>
+        <div class="row"><label>Mostrar aliados</label><div class="sw" data-b="espAllies"></div></div>
+        <div class="slider"><div class="top"><span>Espessura</span><b id="v-espThickness"></b></div><input type="range" data-f="espThickness" min="0.6" max="5" step="0.1"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="p-input">
+      <h2>Injeção</h2>
+      <div class="grid">
+        <div class="row"><label>Backend<span class="hint">interception é o ideal</span></label>
+          <select data-i="inputBackend"><option value="2">mouclass</option><option value="1">interception</option><option value="0">sendinput</option></select>
+        </div>
+        <div class="row"><label>Tecla<span class="hint">bind pelo painel do jogo</span></label><span id="keyName" style="color:#ff8a6a">ALT</span></div>
+      </div>
+    </section>
+
+    <section class="panel" id="p-info">
+      <h2>Sobre</h2>
+      <div class="mono-box">
+        External por leitura de memória, sem injeção de DLL.<br><br>
+        <b>Camada de leitura:</b> OpenProcess elevado → NtReadVirtualMemory → duplicação de handle.<br>
+        <b>Offsets:</b> offsets.json, atualize após cada patch.<br>
+        <b>Overlay:</b> exige jogo em janela sem borda.
+      </div>
+    </section>
+
+    <aside>
+      <h3>Status</h3>
+      <div class="kv"><span>Processo</span><span id="sProc">—</span></div>
+      <div class="kv"><span>PID</span><span id="sPid">—</span></div>
+      <div class="kv"><span>Backend</span><span id="sBackend">—</span></div>
+      <div class="kv"><span>Overlay</span><span>INSERT</span></div>
+      <div class="mono-box">Ajustes salvos automaticamente em <b>config.json</b>.</div>
+    </aside>
+  </main>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+
+// brasas
+for (let i = 0; i < 26; i++) {
+  const e = document.createElement('div');
+  e.className = 'ember';
+  e.style.left = Math.random() * 100 + 'vw';
+  e.style.animationDuration = (5 + Math.random() * 7) + 's';
+  e.style.animationDelay = (Math.random() * 6) + 's';
+  e.style.setProperty('--dx', (Math.random() * 90 - 45) + 'px');
+  document.body.appendChild(e);
+}
+
+// boot
+const phrase = 'BEM-VINDO AO INFERNO';
+const steps = ['abrindo os portoes', 'invocando o hospedeiro', 'lendo a memoria', 'afinando a mira'];
+let k = 0;
+(function type() {
+  $('#tw').textContent = phrase.slice(0, ++k);
+  if (k < phrase.length) setTimeout(type, 55);
+  else {
+    let p = 0;
+    const iv = setInterval(() => {
+      p = Math.min(100, p + 7 + Math.random() * 12);
+      $('#fill').style.width = p + '%';
+      $('#sub').textContent = steps[Math.min(steps.length - 1, Math.floor(p / 26))];
+      if (p >= 100) {
+        clearInterval(iv);
+        setTimeout(() => {
+          $('#boot').classList.add('out');
+          $('#app').classList.add('in');
+          $('#boot').style.display = 'none';
+          refresh();
+        }, 380);
+      }
+    }, 130);
+  }
+})();
+
+// abas
+$$('nav button').forEach(b => b.onclick = () => {
+  $$('nav button').forEach(x => x.classList.remove('sel'));
+  $$('section.panel').forEach(x => x.classList.remove('sel'));
+  b.classList.add('sel');
+  $('#p-' + b.dataset.t).classList.add('sel');
+});
+
+const post = o => fetch('/api/config', {
+  method: 'POST',
+  headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+  body: new URLSearchParams(o)
+});
+
+const keyNames = { 18: 'ALT', 16: 'SHIFT', 17: 'CTRL', 5: 'MOUSE4', 6: 'MOUSE5' };
+
+function paint(s) {
+  $$('.sw').forEach(el => {
+    const on = s[el.dataset.b] === true || s[el.dataset.b] === 'true';
+    el.classList.toggle('on', on);
+  });
+  $$('input[type=range]').forEach(el => {
+    const v = s[el.dataset.f];
+    if (v === undefined || document.activeElement === el) return;
+    el.value = v;
+    const out = $('#v-' + el.dataset.f);
+    if (out) out.textContent = (+v).toFixed(el.dataset.f === 'reactionMs' ? 0 : 2);
+  });
+  $$('select[data-i]').forEach(el => { if (s[el.dataset.i] !== undefined) el.value = s[el.dataset.i]; });
+
+  $('#sProc').textContent = s.attached ? 'conectado' : 'aguardando';
+  $('#sPid').textContent = s.pid || '—';
+  $('#sBackend').textContent = s.backend || '—';
+  $('#keyName').textContent = keyNames[s.activationKey] || ('VK ' + s.activationKey);
+  $('#dProc').className = 'dot ' + (s.attached ? 'on' : 'bad');
+  $('#dIn').className = 'dot ' + (s.backend === 'sendinput' ? 'bad' : 'on');
+  $('#tProc').textContent = s.attached ? 'conectado' : 'offline';
+  $('#tIn').textContent = s.backend || 'input';
+}
+
+async function refresh() {
+  try { paint(await (await fetch('/api/state')).json()); } catch (e) {}
+}
+setInterval(refresh, 900);
+
+$$('.sw').forEach(el => el.onclick = () => {
+  el.classList.toggle('on');
+  post({ [el.dataset.b]: el.classList.contains('on') });
+});
+
+$$('input[type=range]').forEach(el => el.oninput = () => {
+  const out = $('#v-' + el.dataset.f);
+  if (out) out.textContent = (+el.value).toFixed(el.dataset.f === 'reactionMs' ? 0 : 2);
+  post({ [el.dataset.f]: el.value });
+});
+
+$$('select[data-i]').forEach(el => el.onchange = () => post({ [el.dataset.i]: el.value }));
+</script>
+</body>
+</html>

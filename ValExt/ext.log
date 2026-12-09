@@ -1,0 +1,168 @@
+BOOT
+BACKEND mouclass_no_slot err=3
+BACKEND fallback_sendinput
+BACKEND init mode=2 active=sendinput
+PROC direct_stripped st=0xC0000022
+PROC dup_type_index=8
+PROC probe owner=1120 access=0x1FFFFF st=0xC0000022
+PROC probe owner=1384 access=0x1FFFFF st=0xC0000022
+PROC probe owner=2284 access=0x1FFFFF st=0xC0000022
+PROC probe owner=2536 access=0x1478 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC dup_exhausted tries=1327 dups=600 denied=727 noread=1724 accden=600 invh=0 pidmis=0 other=0
+PROC base_unresolved pid=15300
+BOOT attach_fail
+HOOK created=1 error=0
+PROC direct_stripped st=0xC0000022
+PROC dup_type_index=8
+PROC probe owner=1120 access=0x1FFFFF st=0xC0000022
+PROC probe owner=1384 access=0x1FFFFF st=0xC0000022
+PROC probe owner=2284 access=0x1FFFFF st=0xC0000022
+PROC probe owner=2536 access=0x1478 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC dup_exhausted tries=1324 dups=599 denied=725 noread=1722 accden=599 invh=0 pidmis=0 other=0
+PROC base_unresolved pid=15300
+ATTACH fail
+OVERLAY fail
+PROC direct_stripped st=0xC0000022
+PROC dup_type_index=8
+PROC probe owner=1120 access=0x1FFFFF st=0xC0000022
+PROC probe owner=1384 access=0x1FFFFF st=0xC0000022
+PROC probe owner=2284 access=0x1FFFFF st=0xC0000022
+PROC probe owner=2536 access=0x1478 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x101451 st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC probe owner=15300 access=0x1FFFFF st=0xC0000022
+PROC dup_exhausted tries=1325 dups=599 denied=726 noread=1723 accden=599 invh=0 pidmis=0 other=0
+PROC base_unresolved pid=15300
+ATTACH fail

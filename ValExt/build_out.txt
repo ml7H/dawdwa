@@ -1,0 +1,19 @@
+main.cpp
+process.cpp
+offsets.cpp
+esp.cpp
+aim.cpp
+backend.cpp
+input.cpp
+config.cpp
+server.cpp
+overlay.cpp
+qrcodegen.cpp
+imgui.cpp
+imgui_draw.cpp
+imgui_widgets.cpp
+imgui_tables.cpp
+imgui_impl_dx11.cpp
+imgui_impl_win32.cpp
+Gerando C?digo...
+BUILD OK
