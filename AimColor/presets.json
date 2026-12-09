@@ -1,0 +1,23 @@
+{
+  "fov": 150,
+  "tolerance": 30,
+  "sensitivity": 1,
+  "smoothness": 3,
+  "targetColorId": 1,
+  "boneOffset": 0,
+  "speed": 1,
+  "bEnabled": true,
+  "bPaused": false,
+  "paused": false,
+  "fovVisible": true,
+  "fovColor": 0,
+  "fovThickness": 1,
+  "fovOpacity": 1,
+  "crosshairEnabled": true,
+  "crosshairSize": 2,
+  "crosshairGap": 0,
+  "centerDot": false,
+  "activationKey": 6,
+  "captureBind": 0,
+  "openBrowser": true
+}
