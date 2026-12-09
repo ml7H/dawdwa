@@ -1,0 +1,2017 @@
+LIFECYCLE logger_open=1
+BOOT fov=185 color=1 tol=35 vk=6 bind=0 en=1 pz=0 tog=0 bo=35
+ELEVATED=1
+BACKEND interception_started dev=0
+BACKEND init mode=1 active=interception
+THREADS capture=1 aim=1 server=1 overlay=1 input=1
+t=1653281 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+HOOK created=1 error=0
+t=1653531 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+CAPTURE dxgi_ok
+t=1653781 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=3 found=0 sent=0
+t=1654093 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1654750 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1655062 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1655359 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1655687 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1655937 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1656250 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1656515 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1656765 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1657015 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1657328 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1657578 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1658031 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1658281 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1658593 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1658843 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1659093 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1659531 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1659781 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1660109 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1660421 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1660828 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1661078 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1661343 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1661750 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1662078 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1662328 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1662578 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1662828 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1663078 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1663328 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1663578 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1663968 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1664234 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1664484 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1665031 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1665437 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1665812 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1666078 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1666343 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1666625 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1666875 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1667625 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1667875 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1668125 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1668656 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1668906 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1669328 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+TARGET found=1 x=36 y=78 h=31 w=5 pixels=27 color=1 tolerance=35
+TARGET found=1 x=36 y=78 h=31 w=5 pixels=27 color=1 tolerance=35
+TARGET found=1 x=36 y=78 h=31 w=5 pixels=27 color=1 tolerance=35
+t=1669734 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=27 found=1 sent=0
+TARGET found=1 x=36 y=78 h=31 w=5 pixels=27 color=1 tolerance=35
+TARGET found=1 x=36 y=78 h=31 w=5 pixels=27 color=1 tolerance=35
+TARGET found=1 x=36 y=78 h=31 w=5 pixels=27 color=1 tolerance=35
+TARGET found=1 x=36 y=78 h=31 w=5 pixels=27 color=1 tolerance=35
+TARGET found=1 x=36 y=78 h=31 w=5 pixels=27 color=1 tolerance=35
+t=1669984 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=27 found=1 sent=0
+TARGET found=1 x=36 y=78 h=31 w=5 pixels=27 color=1 tolerance=35
+TARGET found=1 x=36 y=78 h=31 w=5 pixels=27 color=1 tolerance=35
+TARGET found=1 x=36 y=78 h=31 w=5 pixels=27 color=1 tolerance=35
+TARGET found=1 x=36 y=78 h=31 w=5 pixels=27 color=1 tolerance=35
+TARGET found=1 x=36 y=78 h=31 w=5 pixels=27 color=1 tolerance=35
+TARGET found=1 x=36 y=78 h=31 w=5 pixels=27 color=1 tolerance=35
+TARGET found=1 x=36 y=78 h=31 w=5 pixels=27 color=1 tolerance=35
+TARGET found=1 x=36 y=78 h=31 w=5 pixels=27 color=1 tolerance=35
+t=1670234 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1670593 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1671000 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1671250 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1671640 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1672296 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1672734 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+TARGET found=1 x=11 y=86 h=23 w=14 pixels=33 color=1 tolerance=35
+t=1673062 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=33 found=1 sent=0
+TARGET found=1 x=12 y=90 h=35 w=16 pixels=54 color=1 tolerance=35
+TARGET found=1 x=12 y=90 h=35 w=16 pixels=54 color=1 tolerance=35
+t=1673437 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=54 found=1 sent=0
+TARGET found=1 x=12 y=90 h=35 w=16 pixels=54 color=1 tolerance=35
+t=1673718 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1673984 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1674265 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+t=1674546 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=0
+TARGET found=1 x=72 y=100 h=41 w=53 pixels=118 color=1 tolerance=35
+TARGET found=1 x=61 y=106 h=42 w=53 pixels=123 color=1 tolerance=35
+t=1674953 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=361 found=1 sent=0
+INPUT event=down button=2
+TARGET found=1 x=57 y=105 h=45 w=42 pixels=125 color=1 tolerance=35
+TARGET found=1 x=110 y=105 h=40 w=52 pixels=113 color=1 tolerance=35
+HIT x=110 y=105 h=40 m=372 sent=1
+t=1675359 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=372 found=1 sent=1
+TARGET found=1 x=114 y=105 h=41 w=53 pixels=129 color=1 tolerance=35
+HIT x=114 y=105 h=41 m=362 sent=2
+TARGET found=1 x=118 y=105 h=41 w=43 pixels=154 color=1 tolerance=35
+HIT x=118 y=105 h=41 m=382 sent=3
+TARGET found=1 x=116 y=105 h=41 w=48 pixels=137 color=1 tolerance=35
+HIT x=116 y=105 h=41 m=320 sent=4
+t=1675609 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=320 found=1 sent=4
+TARGET found=1 x=117 y=104 h=41 w=46 pixels=135 color=1 tolerance=35
+HIT x=117 y=104 h=41 m=354 sent=5
+TARGET found=1 x=113 y=104 h=40 w=50 pixels=153 color=1 tolerance=35
+HIT x=113 y=104 h=40 m=334 sent=6
+TARGET found=1 x=112 y=105 h=40 w=49 pixels=137 color=1 tolerance=35
+HIT x=112 y=105 h=40 m=321 sent=7
+TARGET found=1 x=111 y=105 h=40 w=49 pixels=156 color=1 tolerance=35
+TARGET found=1 x=111 y=107 h=41 w=49 pixels=159 color=1 tolerance=35
+HIT x=111 y=107 h=41 m=332 sent=9
+TARGET found=1 x=114 y=105 h=41 w=53 pixels=145 color=1 tolerance=35
+HIT x=114 y=105 h=41 m=357 sent=10
+TARGET found=1 x=115 y=105 h=42 w=47 pixels=140 color=1 tolerance=35
+HIT x=115 y=105 h=42 m=329 sent=11
+t=1675937 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=329 found=1 sent=11
+TARGET found=1 x=119 y=104 h=42 w=53 pixels=114 color=1 tolerance=35
+HIT x=119 y=104 h=42 m=310 sent=12
+INPUT event=up button=2
+TARGET found=1 x=124 y=104 h=41 w=53 pixels=137 color=1 tolerance=35
+INPUT event=down button=2
+HIT x=124 y=104 h=41 m=377 sent=13
+t=1676234 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=377 found=1 sent=13
+TARGET found=1 x=112 y=105 h=37 w=41 pixels=140 color=1 tolerance=35
+HIT x=112 y=105 h=37 m=328 sent=14
+INPUT event=up button=2
+TARGET found=1 x=106 y=107 h=40 w=48 pixels=151 color=1 tolerance=35
+HIT x=106 y=107 h=40 m=324 sent=15
+t=1676531 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=324 found=1 sent=15
+TARGET found=1 x=106 y=107 h=41 w=50 pixels=159 color=1 tolerance=35
+t=1676843 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=336 found=1 sent=15
+TARGET found=1 x=103 y=106 h=41 w=49 pixels=134 color=1 tolerance=35
+TARGET found=1 x=100 y=103 h=33 w=42 pixels=98 color=1 tolerance=35
+TARGET found=1 x=95 y=104 h=41 w=45 pixels=152 color=1 tolerance=35
+t=1677390 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=322 found=1 sent=15
+TARGET found=1 x=89 y=103 h=39 w=45 pixels=128 color=1 tolerance=35
+t=1677656 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=300 found=1 sent=15
+TARGET found=1 x=88 y=104 h=40 w=47 pixels=147 color=1 tolerance=35
+TARGET found=1 x=89 y=105 h=41 w=47 pixels=156 color=1 tolerance=35
+INPUT event=down button=2
+TARGET found=1 x=88 y=105 h=41 w=47 pixels=148 color=1 tolerance=35
+t=1677921 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=299 found=1 sent=15
+TARGET found=1 x=89 y=100 h=32 w=43 pixels=120 color=1 tolerance=35
+HIT x=89 y=100 h=32 m=300 sent=16
+t=1678171 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=300 found=1 sent=16
+TARGET found=1 x=87 y=104 h=39 w=48 pixels=150 color=1 tolerance=35
+HIT x=87 y=104 h=39 m=314 sent=17
+TARGET found=1 x=87 y=104 h=41 w=48 pixels=147 color=1 tolerance=35
+HIT x=87 y=104 h=41 m=308 sent=18
+t=1678421 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=308 found=1 sent=18
+TARGET found=1 x=89 y=106 h=40 w=50 pixels=144 color=1 tolerance=35
+TARGET found=1 x=90 y=106 h=40 w=49 pixels=141 color=1 tolerance=35
+HIT x=90 y=106 h=40 m=312 sent=20
+TARGET found=1 x=90 y=105 h=40 w=49 pixels=137 color=1 tolerance=35
+HIT x=90 y=105 h=40 m=303 sent=21
+TARGET found=1 x=91 y=106 h=40 w=50 pixels=143 color=1 tolerance=35
+TARGET found=1 x=93 y=106 h=41 w=46 pixels=133 color=1 tolerance=35
+t=1678796 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=316 found=1 sent=21
+TARGET found=1 x=93 y=106 h=41 w=46 pixels=131 color=1 tolerance=35
+TARGET found=1 x=93 y=106 h=41 w=46 pixels=139 color=1 tolerance=35
+HIT x=93 y=106 h=41 m=317 sent=22
+TARGET found=1 x=93 y=106 h=41 w=46 pixels=135 color=1 tolerance=35
+TARGET found=1 x=92 y=106 h=41 w=47 pixels=135 color=1 tolerance=35
+TARGET found=1 x=92 y=106 h=41 w=47 pixels=133 color=1 tolerance=35
+TARGET found=1 x=91 y=105 h=41 w=47 pixels=138 color=1 tolerance=35
+HIT x=91 y=105 h=41 m=300 sent=23
+t=1679046 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=300 found=1 sent=23
+TARGET found=1 x=91 y=106 h=40 w=50 pixels=144 color=1 tolerance=35
+HIT x=91 y=106 h=40 m=304 sent=24
+TARGET found=1 x=90 y=107 h=40 w=50 pixels=148 color=1 tolerance=35
+HIT x=90 y=107 h=40 m=307 sent=25
+TARGET found=1 x=91 y=108 h=41 w=50 pixels=137 color=1 tolerance=35
+TARGET found=1 x=92 y=107 h=41 w=48 pixels=142 color=1 tolerance=35
+TARGET found=1 x=92 y=107 h=41 w=48 pixels=149 color=1 tolerance=35
+t=1679312 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=318 found=1 sent=25
+TARGET found=1 x=92 y=107 h=40 w=48 pixels=154 color=1 tolerance=35
+TARGET found=1 x=92 y=107 h=40 w=48 pixels=157 color=1 tolerance=35
+HIT x=92 y=107 h=40 m=327 sent=26
+INPUT event=up button=2
+TARGET found=1 x=95 y=102 h=34 w=42 pixels=97 color=1 tolerance=35
+HIT x=95 y=102 h=34 m=113 sent=27
+t=1679625 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=113 found=1 sent=27
+TARGET found=1 x=98 y=105 h=39 w=39 pixels=92 color=1 tolerance=35
+t=1680281 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=106 found=1 sent=27
+INPUT event=down button=2
+TARGET found=1 x=96 y=107 h=41 w=42 pixels=108 color=1 tolerance=35
+TARGET found=1 x=107 y=100 h=37 w=36 pixels=68 color=1 tolerance=35
+HIT x=107 y=100 h=37 m=95 sent=28
+TARGET found=1 x=136 y=107 h=49 w=27 pixels=69 color=1 tolerance=35
+HIT x=136 y=107 h=49 m=113 sent=29
+t=1681125 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=113 found=1 sent=29
+TARGET found=1 x=125 y=96 h=51 w=28 pixels=79 color=1 tolerance=35
+HIT x=125 y=96 h=51 m=116 sent=30
+TARGET found=1 x=127 y=86 h=50 w=40 pixels=102 color=1 tolerance=35
+HIT x=127 y=86 h=50 m=112 sent=31
+t=1681921 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=112 found=1 sent=31
+TARGET found=1 x=121 y=87 h=48 w=39 pixels=106 color=1 tolerance=35
+HIT x=121 y=87 h=48 m=109 sent=32
+TARGET found=1 x=112 y=88 h=46 w=37 pixels=106 color=1 tolerance=35
+HIT x=112 y=88 h=46 m=112 sent=33
+TARGET found=1 x=106 y=85 h=50 w=36 pixels=100 color=1 tolerance=35
+HIT x=106 y=85 h=50 m=108 sent=34
+t=1682171 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=108 found=1 sent=34
+TARGET found=1 x=71 y=91 h=50 w=28 pixels=85 color=1 tolerance=35
+HIT x=71 y=91 h=50 m=109 sent=35
+TARGET found=1 x=72 y=90 h=41 w=39 pixels=96 color=1 tolerance=35
+HIT x=72 y=90 h=41 m=110 sent=36
+t=1682828 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=110 found=1 sent=36
+TARGET found=1 x=78 y=96 h=44 w=31 pixels=82 color=1 tolerance=35
+HIT x=78 y=96 h=44 m=99 sent=37
+TARGET found=1 x=79 y=100 h=45 w=38 pixels=90 color=1 tolerance=35
+HIT x=79 y=100 h=45 m=99 sent=38
+t=1683343 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=99 found=1 sent=38
+TARGET found=1 x=83 y=99 h=40 w=37 pixels=88 color=1 tolerance=35
+HIT x=83 y=99 h=40 m=103 sent=39
+TARGET found=1 x=83 y=101 h=40 w=42 pixels=90 color=1 tolerance=35
+HIT x=83 y=101 h=40 m=100 sent=40
+TARGET found=1 x=85 y=103 h=42 w=42 pixels=102 color=1 tolerance=35
+HIT x=85 y=103 h=42 m=113 sent=41
+TARGET found=1 x=88 y=104 h=39 w=41 pixels=91 color=1 tolerance=35
+HIT x=88 y=104 h=39 m=99 sent=42
+t=1683734 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=99 found=1 sent=42
+TARGET found=1 x=88 y=103 h=40 w=42 pixels=107 color=1 tolerance=35
+HIT x=88 y=103 h=40 m=115 sent=43
+t=1684015 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=115 found=1 sent=43
+TARGET found=1 x=90 y=105 h=40 w=41 pixels=107 color=1 tolerance=35
+HIT x=90 y=105 h=40 m=119 sent=44
+TARGET found=1 x=90 y=106 h=43 w=41 pixels=113 color=1 tolerance=35
+HIT x=90 y=106 h=43 m=121 sent=45
+t=1684265 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=121 found=1 sent=45
+TARGET found=1 x=91 y=107 h=45 w=41 pixels=111 color=1 tolerance=35
+TARGET found=1 x=90 y=105 h=44 w=42 pixels=104 color=1 tolerance=35
+HIT x=90 y=105 h=44 m=110 sent=47
+TARGET found=1 x=90 y=105 h=42 w=42 pixels=103 color=1 tolerance=35
+HIT x=90 y=105 h=42 m=112 sent=48
+t=1684515 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=112 found=1 sent=48
+TARGET found=1 x=90 y=106 h=42 w=42 pixels=106 color=1 tolerance=35
+TARGET found=1 x=91 y=105 h=40 w=41 pixels=96 color=1 tolerance=35
+HIT x=91 y=105 h=40 m=106 sent=50
+TARGET found=1 x=93 y=107 h=41 w=41 pixels=95 color=1 tolerance=35
+HIT x=93 y=107 h=41 m=111 sent=51
+TARGET found=1 x=92 y=106 h=44 w=40 pixels=108 color=1 tolerance=35
+HIT x=92 y=106 h=44 m=115 sent=52
+TARGET found=1 x=92 y=105 h=42 w=40 pixels=102 color=1 tolerance=35
+HIT x=92 y=105 h=42 m=110 sent=53
+t=1684843 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=110 found=1 sent=53
+TARGET found=1 x=92 y=107 h=40 w=42 pixels=105 color=1 tolerance=35
+TARGET found=1 x=92 y=108 h=41 w=42 pixels=111 color=1 tolerance=35
+TARGET found=1 x=92 y=107 h=44 w=42 pixels=110 color=1 tolerance=35
+TARGET found=1 x=92 y=107 h=41 w=42 pixels=100 color=1 tolerance=35
+TARGET found=1 x=93 y=106 h=41 w=42 pixels=105 color=1 tolerance=35
+TARGET found=1 x=92 y=106 h=41 w=42 pixels=95 color=1 tolerance=35
+t=1685093 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=102 found=1 sent=53
+TARGET found=1 x=92 y=106 h=41 w=42 pixels=92 color=1 tolerance=35
+HIT x=92 y=106 h=41 m=100 sent=54
+TARGET found=1 x=93 y=108 h=40 w=42 pixels=104 color=1 tolerance=35
+HIT x=93 y=108 h=40 m=114 sent=55
+TARGET found=1 x=93 y=108 h=40 w=42 pixels=101 color=1 tolerance=35
+HIT x=93 y=108 h=40 m=111 sent=56
+TARGET found=1 x=92 y=107 h=44 w=42 pixels=97 color=1 tolerance=35
+TARGET found=1 x=92 y=107 h=41 w=42 pixels=86 color=1 tolerance=35
+HIT x=92 y=107 h=41 m=93 sent=58
+t=1685359 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=93 found=1 sent=58
+TARGET found=1 x=93 y=107 h=41 w=42 pixels=87 color=1 tolerance=35
+INPUT event=up button=2
+TARGET found=1 x=93 y=107 h=42 w=42 pixels=85 color=1 tolerance=35
+t=1685625 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=94 found=1 sent=58
+TARGET found=1 x=93 y=106 h=42 w=40 pixels=85 color=1 tolerance=35
+TARGET found=1 x=77 y=87 h=33 w=38 pixels=42 color=1 tolerance=35
+TARGET found=1 x=82 y=80 h=51 w=42 pixels=97 color=1 tolerance=35
+t=1686015 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=104 found=1 sent=58
+TARGET found=1 x=101 y=89 h=47 w=32 pixels=85 color=1 tolerance=35
+TARGET found=1 x=104 y=88 h=47 w=38 pixels=101 color=1 tolerance=35
+t=1686328 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=120 found=1 sent=58
+INPUT event=down button=2
+TARGET found=1 x=104 y=90 h=53 w=38 pixels=103 color=1 tolerance=35
+HIT x=104 y=90 h=53 m=123 sent=59
+TARGET found=1 x=106 y=89 h=51 w=41 pixels=109 color=1 tolerance=35
+HIT x=106 y=89 h=51 m=115 sent=60
+TARGET found=1 x=104 y=87 h=43 w=44 pixels=108 color=1 tolerance=35
+HIT x=104 y=87 h=43 m=120 sent=61
+t=1686656 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=120 found=1 sent=61
+TARGET found=1 x=101 y=94 h=42 w=44 pixels=110 color=1 tolerance=35
+HIT x=101 y=94 h=42 m=119 sent=62
+TARGET found=1 x=102 y=94 h=42 w=44 pixels=105 color=1 tolerance=35
+HIT x=102 y=94 h=42 m=114 sent=63
+TARGET found=1 x=98 y=96 h=37 w=44 pixels=79 color=1 tolerance=35
+HIT x=98 y=96 h=37 m=101 sent=64
+TARGET found=1 x=98 y=101 h=42 w=44 pixels=97 color=1 tolerance=35
+HIT x=98 y=101 h=42 m=107 sent=65
+TARGET found=1 x=99 y=102 h=42 w=45 pixels=112 color=1 tolerance=35
+HIT x=99 y=102 h=42 m=120 sent=66
+t=1686906 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=120 found=1 sent=66
+TARGET found=1 x=97 y=102 h=42 w=43 pixels=99 color=1 tolerance=35
+HIT x=97 y=102 h=42 m=117 sent=67
+TARGET found=1 x=95 y=103 h=42 w=43 pixels=118 color=1 tolerance=35
+TARGET found=1 x=93 y=104 h=42 w=44 pixels=110 color=1 tolerance=35
+HIT x=93 y=104 h=42 m=116 sent=69
+TARGET found=1 x=94 y=105 h=42 w=45 pixels=108 color=1 tolerance=35
+HIT x=94 y=105 h=42 m=120 sent=70
+TARGET found=1 x=94 y=105 h=42 w=45 pixels=108 color=1 tolerance=35
+HIT x=94 y=105 h=42 m=120 sent=71
+t=1687203 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=120 found=1 sent=71
+TARGET found=1 x=93 y=106 h=41 w=44 pixels=107 color=1 tolerance=35
+TARGET found=1 x=93 y=104 h=41 w=44 pixels=106 color=1 tolerance=35
+HIT x=93 y=104 h=41 m=117 sent=73
+TARGET found=1 x=94 y=105 h=41 w=44 pixels=110 color=1 tolerance=35
+HIT x=94 y=105 h=41 m=116 sent=74
+INPUT event=up button=2
+TARGET found=1 x=93 y=105 h=42 w=43 pixels=97 color=1 tolerance=35
+HIT x=93 y=105 h=42 m=108 sent=75
+TARGET found=1 x=78 y=99 h=47 w=32 pixels=92 color=1 tolerance=35
+t=1687500 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=109 found=1 sent=75
+TARGET found=1 x=25 y=86 h=43 w=27 pixels=70 color=1 tolerance=35
+t=1687781 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=75
+t=1688093 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=75
+t=1688375 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=75
+TARGET found=1 x=42 y=60 h=48 w=27 pixels=76 color=1 tolerance=35
+TARGET found=1 x=44 y=64 h=42 w=30 pixels=95 color=1 tolerance=35
+t=1688875 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=101 found=1 sent=75
+INPUT event=down button=2
+TARGET found=1 x=51 y=65 h=48 w=36 pixels=91 color=1 tolerance=35
+TARGET found=1 x=54 y=68 h=50 w=27 pixels=96 color=1 tolerance=35
+HIT x=54 y=68 h=50 m=103 sent=76
+TARGET found=1 x=56 y=70 h=49 w=36 pixels=98 color=1 tolerance=35
+HIT x=56 y=70 h=49 m=100 sent=77
+TARGET found=1 x=64 y=76 h=46 w=36 pixels=93 color=1 tolerance=35
+HIT x=64 y=76 h=46 m=95 sent=78
+t=1689343 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=95 found=1 sent=78
+TARGET found=1 x=71 y=82 h=41 w=31 pixels=75 color=1 tolerance=35
+HIT x=71 y=82 h=41 m=83 sent=79
+TARGET found=1 x=74 y=88 h=42 w=35 pixels=90 color=1 tolerance=35
+HIT x=74 y=88 h=42 m=98 sent=80
+t=1689609 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=98 found=1 sent=80
+TARGET found=1 x=76 y=90 h=38 w=36 pixels=78 color=1 tolerance=35
+HIT x=76 y=90 h=38 m=88 sent=81
+TARGET found=1 x=80 y=94 h=40 w=36 pixels=83 color=1 tolerance=35
+HIT x=80 y=94 h=40 m=94 sent=82
+t=1690046 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=94 found=1 sent=82
+TARGET found=1 x=84 y=96 h=36 w=36 pixels=60 color=1 tolerance=35
+HIT x=84 y=96 h=36 m=71 sent=83
+TARGET found=1 x=86 y=100 h=40 w=35 pixels=68 color=1 tolerance=35
+HIT x=86 y=100 h=40 m=81 sent=84
+t=1690421 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=81 found=1 sent=84
+TARGET found=1 x=87 y=101 h=38 w=36 pixels=67 color=1 tolerance=35
+HIT x=87 y=101 h=38 m=74 sent=85
+TARGET found=1 x=86 y=100 h=37 w=36 pixels=73 color=1 tolerance=35
+HIT x=86 y=100 h=37 m=87 sent=86
+TARGET found=1 x=89 y=102 h=40 w=36 pixels=92 color=1 tolerance=35
+HIT x=89 y=102 h=40 m=102 sent=87
+TARGET found=1 x=91 y=102 h=39 w=36 pixels=82 color=1 tolerance=35
+HIT x=91 y=102 h=39 m=95 sent=88
+t=1690906 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=95 found=1 sent=88
+TARGET found=1 x=90 y=104 h=41 w=36 pixels=87 color=1 tolerance=35
+HIT x=90 y=104 h=41 m=98 sent=89
+TARGET found=1 x=90 y=106 h=41 w=36 pixels=80 color=1 tolerance=35
+HIT x=90 y=106 h=41 m=89 sent=90
+TARGET found=1 x=92 y=105 h=40 w=35 pixels=78 color=1 tolerance=35
+HIT x=92 y=105 h=40 m=92 sent=91
+t=1691203 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=92 found=1 sent=91
+TARGET found=1 x=93 y=107 h=41 w=35 pixels=82 color=1 tolerance=35
+TARGET found=1 x=93 y=107 h=41 w=35 pixels=85 color=1 tolerance=35
+TARGET found=1 x=93 y=106 h=41 w=35 pixels=79 color=1 tolerance=35
+TARGET found=1 x=93 y=106 h=41 w=35 pixels=80 color=1 tolerance=35
+t=1691484 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=94 found=1 sent=91
+TARGET found=1 x=94 y=106 h=41 w=36 pixels=90 color=1 tolerance=35
+HIT x=94 y=106 h=41 m=102 sent=92
+TARGET found=1 x=94 y=105 h=41 w=35 pixels=74 color=1 tolerance=35
+HIT x=94 y=105 h=41 m=86 sent=93
+TARGET found=1 x=94 y=105 h=42 w=35 pixels=82 color=1 tolerance=35
+TARGET found=1 x=94 y=107 h=41 w=36 pixels=87 color=1 tolerance=35
+TARGET found=1 x=94 y=107 h=42 w=36 pixels=77 color=1 tolerance=35
+HIT x=94 y=107 h=42 m=87 sent=95
+TARGET found=1 x=94 y=107 h=42 w=36 pixels=78 color=1 tolerance=35
+TARGET found=1 x=93 y=106 h=40 w=36 pixels=82 color=1 tolerance=35
+TARGET found=1 x=93 y=105 h=39 w=36 pixels=77 color=1 tolerance=35
+HIT x=93 y=105 h=39 m=88 sent=96
+t=1691765 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=88 found=1 sent=96
+TARGET found=1 x=92 y=106 h=38 w=36 pixels=81 color=1 tolerance=35
+TARGET found=1 x=92 y=108 h=42 w=36 pixels=89 color=1 tolerance=35
+HIT x=92 y=108 h=42 m=96 sent=97
+TARGET found=1 x=94 y=107 h=42 w=36 pixels=78 color=1 tolerance=35
+HIT x=94 y=107 h=42 m=86 sent=98
+TARGET found=1 x=105 y=107 h=41 w=36 pixels=91 color=1 tolerance=35
+HIT x=105 y=107 h=41 m=101 sent=99
+t=1692062 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=101 found=1 sent=99
+TARGET found=1 x=102 y=107 h=41 w=35 pixels=81 color=1 tolerance=35
+HIT x=102 y=107 h=41 m=93 sent=100
+TARGET found=1 x=101 y=107 h=40 w=36 pixels=82 color=1 tolerance=35
+HIT x=101 y=107 h=40 m=94 sent=101
+t=1692390 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=94 found=1 sent=101
+TARGET found=1 x=90 y=105 h=40 w=32 pixels=92 color=1 tolerance=35
+HIT x=90 y=105 h=40 m=106 sent=102
+TARGET found=1 x=86 y=107 h=41 w=36 pixels=92 color=1 tolerance=35
+HIT x=86 y=107 h=41 m=99 sent=103
+TARGET found=1 x=87 y=105 h=42 w=35 pixels=78 color=1 tolerance=35
+HIT x=87 y=105 h=42 m=87 sent=104
+t=1692656 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=87 found=1 sent=104
+TARGET found=1 x=88 y=105 h=36 w=35 pixels=74 color=1 tolerance=35
+HIT x=88 y=105 h=36 m=89 sent=105
+t=1692906 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=89 found=1 sent=105
+TARGET found=1 x=93 y=106 h=39 w=35 pixels=77 color=1 tolerance=35
+INPUT event=up button=2
+TARGET found=1 x=100 y=106 h=34 w=36 pixels=80 color=1 tolerance=35
+HIT x=100 y=106 h=34 m=93 sent=106
+TARGET found=1 x=91 y=105 h=46 w=36 pixels=95 color=1 tolerance=35
+t=1693765 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=100 found=1 sent=106
+TARGET found=1 x=73 y=94 h=44 w=28 pixels=91 color=1 tolerance=35
+TARGET found=1 x=38 y=35 h=31 w=26 pixels=38 color=1 tolerance=35
+TARGET found=1 x=38 y=35 h=35 w=26 pixels=39 color=1 tolerance=35
+t=1694156 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=39 found=1 sent=106
+TARGET found=1 x=38 y=33 h=37 w=27 pixels=50 color=1 tolerance=35
+TARGET found=1 x=39 y=33 h=36 w=23 pixels=45 color=1 tolerance=35
+TARGET found=1 x=37 y=34 h=34 w=27 pixels=40 color=1 tolerance=35
+TARGET found=1 x=38 y=31 h=21 w=29 pixels=32 color=1 tolerance=35
+TARGET found=1 x=37 y=31 h=26 w=27 pixels=32 color=1 tolerance=35
+t=1694484 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=32 found=1 sent=106
+TARGET found=1 x=37 y=31 h=26 w=27 pixels=32 color=1 tolerance=35
+TARGET found=1 x=38 y=31 h=26 w=27 pixels=31 color=1 tolerance=35
+TARGET found=1 x=39 y=30 h=26 w=24 pixels=22 color=1 tolerance=35
+TARGET found=1 x=38 y=30 h=26 w=23 pixels=28 color=1 tolerance=35
+t=1694781 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=28 found=1 sent=106
+TARGET found=1 x=38 y=30 h=26 w=23 pixels=28 color=1 tolerance=35
+TARGET found=1 x=37 y=30 h=27 w=24 pixels=27 color=1 tolerance=35
+TARGET found=1 x=36 y=31 h=23 w=22 pixels=19 color=1 tolerance=35
+t=1695234 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=19 found=1 sent=106
+TARGET found=1 x=37 y=31 h=24 w=23 pixels=26 color=1 tolerance=35
+TARGET found=1 x=38 y=30 h=24 w=22 pixels=27 color=1 tolerance=35
+t=1695500 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=27 found=1 sent=106
+TARGET found=1 x=38 y=29 h=24 w=23 pixels=29 color=1 tolerance=35
+TARGET found=1 x=38 y=29 h=24 w=23 pixels=29 color=1 tolerance=35
+TARGET found=1 x=38 y=29 h=24 w=23 pixels=29 color=1 tolerance=35
+t=1695765 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1696015 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1696265 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1696531 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1696781 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1697046 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1697531 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1697796 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1698250 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1698500 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1698750 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1699015 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1699265 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1699625 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1699875 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1700140 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1700390 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1700640 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1700890 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1701140 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1701390 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1701640 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1701890 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1702140 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1702390 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1702640 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1703031 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1703281 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1703625 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1703890 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1704234 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1704484 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1704765 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1705015 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1705265 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1705515 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1705781 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1706062 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1706312 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1706562 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+t=1706828 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=106
+TARGET found=1 x=37 y=30 h=26 w=24 pixels=25 color=1 tolerance=35
+t=1707125 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=25 found=1 sent=106
+TARGET found=1 x=39 y=30 h=27 w=27 pixels=34 color=1 tolerance=35
+TARGET found=1 x=41 y=30 h=28 w=27 pixels=37 color=1 tolerance=35
+t=1707390 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=37 found=1 sent=106
+TARGET found=1 x=41 y=40 h=42 w=27 pixels=71 color=1 tolerance=35
+TARGET found=1 x=49 y=56 h=43 w=36 pixels=88 color=1 tolerance=35
+t=1707687 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=96 found=1 sent=106
+INPUT event=down button=2
+TARGET found=1 x=58 y=71 h=49 w=27 pixels=83 color=1 tolerance=35
+TARGET found=1 x=71 y=92 h=49 w=27 pixels=87 color=1 tolerance=35
+HIT x=71 y=92 h=49 m=96 sent=107
+t=1708531 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=96 found=1 sent=107
+TARGET found=1 x=78 y=93 h=39 w=36 pixels=81 color=1 tolerance=35
+HIT x=78 y=93 h=39 m=89 sent=108
+TARGET found=1 x=87 y=98 h=38 w=36 pixels=67 color=1 tolerance=35
+HIT x=87 y=98 h=38 m=79 sent=109
+t=1708984 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=79 found=1 sent=109
+TARGET found=1 x=87 y=100 h=40 w=36 pixels=70 color=1 tolerance=35
+HIT x=87 y=100 h=40 m=77 sent=110
+TARGET found=1 x=88 y=102 h=39 w=36 pixels=90 color=1 tolerance=35
+HIT x=88 y=102 h=39 m=100 sent=111
+TARGET found=1 x=91 y=108 h=39 w=36 pixels=74 color=1 tolerance=35
+HIT x=91 y=108 h=39 m=84 sent=112
+INPUT event=up button=2
+TARGET found=1 x=92 y=106 h=41 w=35 pixels=76 color=1 tolerance=35
+INPUT event=down button=2
+TARGET found=1 x=92 y=106 h=42 w=32 pixels=77 color=1 tolerance=35
+t=1709250 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=86 found=1 sent=112
+TARGET found=1 x=92 y=105 h=34 w=35 pixels=71 color=1 tolerance=35
+TARGET found=1 x=92 y=106 h=39 w=35 pixels=73 color=1 tolerance=35
+t=1709500 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=85 found=1 sent=112
+TARGET found=1 x=91 y=105 h=39 w=35 pixels=70 color=1 tolerance=35
+HIT x=91 y=105 h=39 m=85 sent=113
+TARGET found=1 x=99 y=106 h=40 w=36 pixels=82 color=1 tolerance=35
+HIT x=99 y=106 h=40 m=93 sent=114
+t=1709765 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=93 found=1 sent=114
+TARGET found=1 x=95 y=106 h=38 w=36 pixels=78 color=1 tolerance=35
+HIT x=95 y=106 h=38 m=87 sent=115
+t=1710015 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=87 found=1 sent=115
+TARGET found=1 x=94 y=106 h=39 w=36 pixels=79 color=1 tolerance=35
+HIT x=94 y=106 h=39 m=91 sent=116
+TARGET found=1 x=94 y=107 h=41 w=32 pixels=81 color=1 tolerance=35
+HIT x=94 y=107 h=41 m=92 sent=117
+t=1710484 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=92 found=1 sent=117
+TARGET found=1 x=95 y=107 h=41 w=32 pixels=82 color=1 tolerance=35
+HIT x=95 y=107 h=41 m=93 sent=118
+INPUT event=up button=2
+TARGET found=1 x=133 y=106 h=49 w=28 pixels=71 color=1 tolerance=35
+TARGET found=1 x=143 y=106 h=50 w=27 pixels=74 color=1 tolerance=35
+TARGET found=1 x=157 y=106 h=52 w=27 pixels=72 color=1 tolerance=35
+t=1710750 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=96 found=1 sent=119
+TARGET found=1 x=156 y=104 h=43 w=30 pixels=69 color=1 tolerance=35
+TARGET found=1 x=158 y=103 h=40 w=31 pixels=70 color=1 tolerance=35
+TARGET found=1 x=154 y=103 h=40 w=36 pixels=82 color=1 tolerance=35
+TARGET found=1 x=28 y=101 h=46 w=27 pixels=100 color=1 tolerance=35
+TARGET found=1 x=27 y=99 h=40 w=30 pixels=110 color=1 tolerance=35
+t=1711187 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=136 found=1 sent=119
+TARGET found=1 x=27 y=99 h=40 w=30 pixels=107 color=1 tolerance=35
+TARGET found=1 x=33 y=99 h=41 w=36 pixels=126 color=1 tolerance=35
+TARGET found=1 x=53 y=92 h=48 w=51 pixels=169 color=1 tolerance=35
+INPUT event=down button=2
+TARGET found=1 x=74 y=82 h=47 w=53 pixels=113 color=1 tolerance=35
+TARGET found=1 x=88 y=84 h=43 w=45 pixels=128 color=1 tolerance=35
+HIT x=88 y=84 h=43 m=270 sent=120
+t=1711609 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=270 found=1 sent=120
+TARGET found=1 x=86 y=82 h=45 w=48 pixels=142 color=1 tolerance=35
+HIT x=86 y=82 h=45 m=270 sent=121
+TARGET found=1 x=88 y=92 h=36 w=50 pixels=134 color=1 tolerance=35
+HIT x=88 y=92 h=36 m=289 sent=122
+t=1711859 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=289 found=1 sent=122
+TARGET found=1 x=92 y=98 h=36 w=50 pixels=132 color=1 tolerance=35
+HIT x=92 y=98 h=36 m=278 sent=123
+TARGET found=1 x=96 y=101 h=35 w=49 pixels=145 color=1 tolerance=35
+HIT x=96 y=101 h=35 m=304 sent=124
+t=1712312 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=304 found=1 sent=124
+TARGET found=1 x=102 y=103 h=36 w=47 pixels=133 color=1 tolerance=35
+HIT x=102 y=103 h=36 m=293 sent=125
+TARGET found=1 x=98 y=105 h=38 w=45 pixels=135 color=1 tolerance=35
+HIT x=98 y=105 h=38 m=288 sent=126
+t=1712640 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=288 found=1 sent=126
+TARGET found=1 x=97 y=106 h=41 w=48 pixels=151 color=1 tolerance=35
+HIT x=97 y=106 h=41 m=280 sent=127
+TARGET found=1 x=90 y=106 h=40 w=42 pixels=139 color=1 tolerance=35
+HIT x=90 y=106 h=40 m=281 sent=128
+t=1712890 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=281 found=1 sent=128
+TARGET found=1 x=97 y=105 h=32 w=48 pixels=122 color=1 tolerance=35
+HIT x=97 y=105 h=32 m=272 sent=129
+t=1713187 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=272 found=1 sent=129
+TARGET found=1 x=96 y=107 h=39 w=47 pixels=132 color=1 tolerance=35
+HIT x=96 y=107 h=39 m=268 sent=130
+t=1713609 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=268 found=1 sent=130
+TARGET found=1 x=90 y=105 h=41 w=42 pixels=139 color=1 tolerance=35
+TARGET found=1 x=90 y=106 h=39 w=48 pixels=130 color=1 tolerance=35
+HIT x=90 y=106 h=39 m=260 sent=132
+TARGET found=1 x=91 y=106 h=36 w=48 pixels=137 color=1 tolerance=35
+HIT x=91 y=106 h=36 m=281 sent=133
+TARGET found=1 x=98 y=105 h=37 w=47 pixels=148 color=1 tolerance=35
+TARGET found=1 x=101 y=105 h=40 w=46 pixels=136 color=1 tolerance=35
+HIT x=101 y=105 h=40 m=277 sent=135
+t=1713968 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=277 found=1 sent=135
+TARGET found=1 x=96 y=106 h=36 w=45 pixels=117 color=1 tolerance=35
+HIT x=96 y=106 h=36 m=270 sent=136
+INPUT event=up button=2
+TARGET found=1 x=101 y=106 h=43 w=53 pixels=123 color=1 tolerance=35
+HIT x=101 y=106 h=43 m=266 sent=137
+TARGET found=1 x=51 y=101 h=43 w=27 pixels=79 color=1 tolerance=35
+t=1714515 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=177 found=1 sent=137
+TARGET found=1 x=59 y=98 h=41 w=48 pixels=115 color=1 tolerance=35
+TARGET found=1 x=73 y=95 h=47 w=39 pixels=117 color=1 tolerance=35
+t=1714828 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=233 found=1 sent=137
+INPUT event=down button=2
+TARGET found=1 x=82 y=99 h=43 w=39 pixels=94 color=1 tolerance=35
+TARGET found=1 x=93 y=99 h=43 w=46 pixels=117 color=1 tolerance=35
+HIT x=93 y=99 h=43 m=277 sent=138
+TARGET found=1 x=92 y=98 h=43 w=46 pixels=112 color=1 tolerance=35
+HIT x=92 y=98 h=43 m=278 sent=139
+t=1715375 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=278 found=1 sent=139
+TARGET found=1 x=87 y=101 h=40 w=53 pixels=132 color=1 tolerance=35
+HIT x=87 y=101 h=40 m=297 sent=140
+TARGET found=1 x=86 y=103 h=37 w=52 pixels=124 color=1 tolerance=35
+HIT x=86 y=103 h=37 m=279 sent=141
+t=1715718 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=279 found=1 sent=141
+TARGET found=1 x=86 y=105 h=41 w=50 pixels=121 color=1 tolerance=35
+HIT x=86 y=105 h=41 m=273 sent=142
+TARGET found=1 x=89 y=107 h=41 w=45 pixels=123 color=1 tolerance=35
+HIT x=89 y=107 h=41 m=317 sent=143
+TARGET found=1 x=91 y=106 h=40 w=45 pixels=120 color=1 tolerance=35
+HIT x=91 y=106 h=40 m=310 sent=144
+TARGET found=1 x=93 y=106 h=42 w=44 pixels=124 color=1 tolerance=35
+TARGET found=1 x=96 y=108 h=42 w=45 pixels=129 color=1 tolerance=35
+HIT x=96 y=108 h=42 m=303 sent=145
+t=1715968 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=303 found=1 sent=145
+TARGET found=1 x=88 y=102 h=29 w=49 pixels=94 color=1 tolerance=35
+HIT x=88 y=102 h=29 m=301 sent=146
+TARGET found=1 x=88 y=106 h=39 w=45 pixels=113 color=1 tolerance=35
+HIT x=88 y=106 h=39 m=285 sent=147
+t=1716718 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=285 found=1 sent=147
+TARGET found=1 x=88 y=107 h=43 w=45 pixels=121 color=1 tolerance=35
+HIT x=88 y=107 h=43 m=281 sent=148
+TARGET found=1 x=93 y=113 h=32 w=43 pixels=96 color=1 tolerance=35
+HIT x=93 y=113 h=32 m=316 sent=149
+TARGET found=1 x=134 y=104 h=40 w=27 pixels=125 color=1 tolerance=35
+HIT x=134 y=104 h=40 m=268 sent=150
+t=1717125 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=268 found=1 sent=150
+TARGET found=1 x=119 y=106 h=40 w=38 pixels=186 color=1 tolerance=35
+HIT x=119 y=106 h=40 m=214 sent=151
+TARGET found=1 x=119 y=105 h=41 w=38 pixels=174 color=1 tolerance=35
+HIT x=119 y=105 h=41 m=200 sent=152
+INPUT event=up button=2
+TARGET found=1 x=98 y=103 h=45 w=31 pixels=110 color=1 tolerance=35
+HIT x=98 y=103 h=45 m=126 sent=153
+TARGET found=1 x=96 y=103 h=41 w=38 pixels=110 color=1 tolerance=35
+t=1717453 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=115 found=1 sent=153
+TARGET found=1 x=92 y=101 h=48 w=40 pixels=102 color=1 tolerance=35
+TARGET found=1 x=76 y=96 h=40 w=30 pixels=104 color=1 tolerance=35
+TARGET found=1 x=70 y=93 h=40 w=36 pixels=125 color=1 tolerance=35
+TARGET found=1 x=75 y=93 h=41 w=46 pixels=147 color=1 tolerance=35
+TARGET found=1 x=69 y=91 h=40 w=36 pixels=135 color=1 tolerance=35
+t=1717703 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=157 found=1 sent=153
+TARGET found=1 x=86 y=88 h=47 w=31 pixels=73 color=1 tolerance=35
+TARGET found=1 x=99 y=88 h=45 w=29 pixels=88 color=1 tolerance=35
+t=1717984 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=216 found=1 sent=153
+TARGET found=1 x=106 y=86 h=41 w=43 pixels=137 color=1 tolerance=35
+TARGET found=1 x=107 y=86 h=40 w=48 pixels=147 color=1 tolerance=35
+TARGET found=1 x=102 y=91 h=35 w=49 pixels=152 color=1 tolerance=35
+t=1718234 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=193 found=1 sent=153
+TARGET found=1 x=91 y=90 h=40 w=42 pixels=130 color=1 tolerance=35
+TARGET found=1 x=61 y=81 h=40 w=27 pixels=93 color=1 tolerance=35
+t=1718515 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=190 found=1 sent=153
+TARGET found=1 x=24 y=75 h=40 w=27 pixels=100 color=1 tolerance=35
+TARGET found=1 x=15 y=76 h=41 w=26 pixels=79 color=1 tolerance=35
+TARGET found=1 x=15 y=77 h=42 w=23 pixels=75 color=1 tolerance=35
+TARGET found=1 x=11 y=77 h=31 w=14 pixels=36 color=1 tolerance=35
+TARGET found=1 x=11 y=78 h=28 w=12 pixels=32 color=1 tolerance=35
+t=1718765 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=32 found=1 sent=153
+TARGET found=1 x=10 y=80 h=28 w=12 pixels=23 color=1 tolerance=35
+TARGET found=1 x=10 y=81 h=34 w=11 pixels=31 color=1 tolerance=35
+TARGET found=1 x=10 y=78 h=34 w=13 pixels=34 color=1 tolerance=35
+TARGET found=1 x=11 y=77 h=28 w=14 pixels=35 color=1 tolerance=35
+TARGET found=1 x=12 y=79 h=30 w=15 pixels=43 color=1 tolerance=35
+TARGET found=1 x=15 y=77 h=36 w=20 pixels=54 color=1 tolerance=35
+TARGET found=1 x=16 y=79 h=43 w=26 pixels=95 color=1 tolerance=35
+INPUT event=down button=2
+TARGET found=1 x=21 y=79 h=43 w=29 pixels=101 color=1 tolerance=35
+t=1719031 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=107 found=1 sent=153
+TARGET found=1 x=23 y=79 h=41 w=26 pixels=98 color=1 tolerance=35
+HIT x=23 y=79 h=41 m=116 sent=154
+TARGET found=1 x=22 y=78 h=40 w=28 pixels=81 color=1 tolerance=35
+TARGET found=1 x=31 y=84 h=40 w=32 pixels=108 color=1 tolerance=35
+HIT x=31 y=84 h=40 m=153 sent=156
+TARGET found=1 x=35 y=86 h=40 w=30 pixels=103 color=1 tolerance=35
+HIT x=35 y=86 h=40 m=155 sent=157
+TARGET found=1 x=77 y=105 h=29 w=40 pixels=95 color=1 tolerance=35
+HIT x=77 y=105 h=29 m=198 sent=158
+TARGET found=1 x=85 y=109 h=36 w=48 pixels=134 color=1 tolerance=35
+HIT x=85 y=109 h=36 m=209 sent=159
+t=1719281 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=209 found=1 sent=159
+TARGET found=1 x=99 y=108 h=39 w=33 pixels=89 color=1 tolerance=35
+HIT x=99 y=108 h=39 m=265 sent=160
+TARGET found=1 x=103 y=106 h=41 w=44 pixels=125 color=1 tolerance=35
+HIT x=103 y=106 h=41 m=251 sent=161
+t=1719562 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=251 found=1 sent=161
+TARGET found=1 x=102 y=107 h=39 w=53 pixels=156 color=1 tolerance=35
+HIT x=102 y=107 h=39 m=242 sent=162
+TARGET found=1 x=99 y=106 h=39 w=53 pixels=153 color=1 tolerance=35
+HIT x=99 y=106 h=39 m=227 sent=163
+TARGET found=1 x=98 y=116 h=37 w=53 pixels=181 color=1 tolerance=35
+HIT x=98 y=116 h=37 m=230 sent=164
+t=1719828 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=230 found=1 sent=164
+TARGET found=1 x=96 y=104 h=47 w=53 pixels=182 color=1 tolerance=35
+HIT x=96 y=104 h=47 m=213 sent=165
+TARGET found=1 x=100 y=104 h=40 w=48 pixels=153 color=1 tolerance=35
+HIT x=100 y=104 h=40 m=229 sent=166
+TARGET found=1 x=108 y=105 h=37 w=37 pixels=99 color=1 tolerance=35
+HIT x=108 y=105 h=37 m=239 sent=167
+t=1720109 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=239 found=1 sent=167
+TARGET found=1 x=110 y=107 h=41 w=46 pixels=151 color=1 tolerance=35
+HIT x=110 y=107 h=41 m=240 sent=168
+TARGET found=1 x=108 y=106 h=42 w=51 pixels=147 color=1 tolerance=35
+HIT x=108 y=106 h=42 m=179 sent=169
+TARGET found=1 x=99 y=112 h=30 w=42 pixels=130 color=1 tolerance=35
+HIT x=99 y=112 h=30 m=194 sent=170
+t=1720406 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=194 found=1 sent=170
+TARGET found=1 x=97 y=116 h=37 w=49 pixels=163 color=1 tolerance=35
+HIT x=97 y=116 h=37 m=187 sent=171
+TARGET found=1 x=93 y=103 h=49 w=44 pixels=151 color=1 tolerance=35
+TARGET found=1 x=93 y=103 h=37 w=52 pixels=146 color=1 tolerance=35
+HIT x=93 y=103 h=37 m=164 sent=173
+t=1720703 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=164 found=1 sent=173
+TARGET found=1 x=94 y=103 h=37 w=52 pixels=140 color=1 tolerance=35
+HIT x=94 y=103 h=37 m=152 sent=174
+TARGET found=1 x=93 y=106 h=37 w=50 pixels=138 color=1 tolerance=35
+HIT x=93 y=106 h=37 m=161 sent=175
+TARGET found=1 x=95 y=113 h=32 w=47 pixels=144 color=1 tolerance=35
+HIT x=95 y=113 h=32 m=183 sent=176
+t=1721031 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=183 found=1 sent=176
+TARGET found=1 x=92 y=107 h=47 w=48 pixels=163 color=1 tolerance=35
+HIT x=92 y=107 h=47 m=173 sent=177
+TARGET found=1 x=92 y=102 h=43 w=52 pixels=156 color=1 tolerance=35
+HIT x=92 y=102 h=43 m=165 sent=178
+TARGET found=1 x=94 y=103 h=37 w=53 pixels=146 color=1 tolerance=35
+HIT x=94 y=103 h=37 m=161 sent=179
+TARGET found=1 x=94 y=106 h=38 w=50 pixels=140 color=1 tolerance=35
+HIT x=94 y=106 h=38 m=152 sent=180
+TARGET found=1 x=94 y=106 h=38 w=50 pixels=143 color=1 tolerance=35
+HIT x=94 y=106 h=38 m=155 sent=181
+t=1721375 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=155 found=1 sent=181
+TARGET found=1 x=94 y=104 h=40 w=46 pixels=138 color=1 tolerance=35
+TARGET found=1 x=93 y=106 h=37 w=50 pixels=140 color=1 tolerance=35
+HIT x=93 y=106 h=37 m=159 sent=183
+TARGET found=1 x=94 y=107 h=39 w=48 pixels=137 color=1 tolerance=35
+HIT x=94 y=107 h=39 m=164 sent=184
+TARGET found=1 x=92 y=106 h=37 w=48 pixels=134 color=1 tolerance=35
+TARGET found=1 x=93 y=107 h=40 w=53 pixels=143 color=1 tolerance=35
+TARGET found=1 x=94 y=108 h=42 w=52 pixels=142 color=1 tolerance=35
+HIT x=94 y=108 h=42 m=157 sent=185
+t=1721640 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=157 found=1 sent=185
+TARGET found=1 x=94 y=107 h=42 w=51 pixels=164 color=1 tolerance=35
+TARGET found=1 x=94 y=107 h=40 w=52 pixels=143 color=1 tolerance=35
+HIT x=94 y=107 h=40 m=159 sent=187
+TARGET found=1 x=94 y=106 h=37 w=50 pixels=146 color=1 tolerance=35
+HIT x=94 y=106 h=37 m=159 sent=188
+TARGET found=1 x=96 y=107 h=42 w=52 pixels=153 color=1 tolerance=35
+HIT x=96 y=107 h=42 m=163 sent=189
+t=1721890 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=163 found=1 sent=189
+TARGET found=1 x=94 y=107 h=41 w=51 pixels=151 color=1 tolerance=35
+HIT x=94 y=107 h=41 m=160 sent=190
+TARGET found=1 x=94 y=105 h=40 w=52 pixels=152 color=1 tolerance=35
+HIT x=94 y=105 h=40 m=163 sent=191
+t=1722140 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=163 found=1 sent=191
+TARGET found=1 x=94 y=107 h=40 w=52 pixels=144 color=1 tolerance=35
+HIT x=94 y=107 h=40 m=155 sent=192
+t=1722468 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=155 found=1 sent=192
+TARGET found=1 x=97 y=105 h=31 w=49 pixels=114 color=1 tolerance=35
+HIT x=97 y=105 h=31 m=153 sent=193
+TARGET found=1 x=96 y=111 h=31 w=48 pixels=133 color=1 tolerance=35
+HIT x=96 y=111 h=31 m=167 sent=194
+t=1723031 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=167 found=1 sent=194
+TARGET found=1 x=95 y=110 h=40 w=51 pixels=150 color=1 tolerance=35
+HIT x=95 y=110 h=40 m=162 sent=195
+TARGET found=1 x=95 y=101 h=46 w=47 pixels=152 color=1 tolerance=35
+TARGET found=1 x=96 y=105 h=37 w=51 pixels=151 color=1 tolerance=35
+HIT x=96 y=105 h=37 m=162 sent=197
+t=1723531 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=162 found=1 sent=197
+TARGET found=1 x=96 y=113 h=32 w=46 pixels=144 color=1 tolerance=35
+HIT x=96 y=113 h=32 m=188 sent=198
+t=1723796 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=188 found=1 sent=198
+TARGET found=1 x=96 y=102 h=50 w=49 pixels=150 color=1 tolerance=35
+HIT x=96 y=102 h=50 m=150 sent=199
+TARGET found=1 x=97 y=101 h=42 w=49 pixels=147 color=1 tolerance=35
+HIT x=97 y=101 h=42 m=154 sent=200
+t=1724218 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=154 found=1 sent=200
+TARGET found=1 x=95 y=105 h=32 w=49 pixels=117 color=1 tolerance=35
+HIT x=95 y=105 h=32 m=146 sent=201
+TARGET found=1 x=99 y=105 h=40 w=49 pixels=153 color=1 tolerance=35
+HIT x=99 y=105 h=40 m=160 sent=202
+t=1724703 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=160 found=1 sent=202
+TARGET found=1 x=98 y=113 h=29 w=47 pixels=130 color=1 tolerance=35
+HIT x=98 y=113 h=29 m=167 sent=203
+TARGET found=1 x=110 y=110 h=27 w=21 pixels=45 color=1 tolerance=35
+HIT x=110 y=110 h=27 m=45 sent=204
+t=1725015 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=45 found=1 sent=204
+TARGET found=1 x=104 y=98 h=38 w=32 pixels=87 color=1 tolerance=35
+HIT x=104 y=98 h=38 m=87 sent=205
+TARGET found=1 x=102 y=101 h=39 w=33 pixels=86 color=1 tolerance=35
+HIT x=102 y=101 h=39 m=87 sent=206
+t=1725390 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=87 found=1 sent=206
+TARGET found=1 x=101 y=103 h=38 w=33 pixels=82 color=1 tolerance=35
+HIT x=101 y=103 h=38 m=85 sent=207
+TARGET found=1 x=96 y=105 h=38 w=33 pixels=79 color=1 tolerance=35
+HIT x=96 y=105 h=38 m=82 sent=208
+TARGET found=1 x=95 y=105 h=38 w=33 pixels=79 color=1 tolerance=35
+HIT x=95 y=105 h=38 m=81 sent=209
+TARGET found=1 x=91 y=106 h=37 w=33 pixels=93 color=1 tolerance=35
+HIT x=91 y=106 h=37 m=95 sent=210
+TARGET found=1 x=93 y=106 h=38 w=33 pixels=82 color=1 tolerance=35
+t=1725687 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=84 found=1 sent=210
+TARGET found=1 x=92 y=106 h=38 w=33 pixels=79 color=1 tolerance=35
+TARGET found=1 x=93 y=106 h=39 w=33 pixels=79 color=1 tolerance=35
+TARGET found=1 x=93 y=112 h=29 w=33 pixels=67 color=1 tolerance=35
+HIT x=93 y=112 h=29 m=78 sent=211
+TARGET found=1 x=129 y=106 h=26 w=27 pixels=33 color=1 tolerance=35
+HIT x=129 y=106 h=26 m=35 sent=212
+t=1726015 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=35 found=1 sent=212
+TARGET found=1 x=111 y=103 h=34 w=29 pixels=90 color=1 tolerance=35
+HIT x=111 y=103 h=34 m=90 sent=213
+TARGET found=1 x=111 y=102 h=35 w=29 pixels=78 color=1 tolerance=35
+HIT x=111 y=102 h=35 m=78 sent=214
+t=1726265 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=78 found=1 sent=214
+TARGET found=1 x=100 y=99 h=34 w=29 pixels=60 color=1 tolerance=35
+TARGET found=1 x=95 y=103 h=33 w=29 pixels=58 color=1 tolerance=35
+HIT x=95 y=103 h=33 m=81 sent=216
+TARGET found=1 x=98 y=100 h=31 w=29 pixels=51 color=1 tolerance=35
+HIT x=98 y=100 h=31 m=71 sent=217
+TARGET found=1 x=103 y=105 h=34 w=29 pixels=70 color=1 tolerance=35
+HIT x=103 y=105 h=34 m=70 sent=218
+t=1726593 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=70 found=1 sent=218
+TARGET found=1 x=99 y=104 h=36 w=29 pixels=74 color=1 tolerance=35
+HIT x=99 y=104 h=36 m=80 sent=219
+TARGET found=1 x=95 y=106 h=33 w=29 pixels=67 color=1 tolerance=35
+HIT x=95 y=106 h=33 m=89 sent=220
+TARGET found=1 x=94 y=104 h=34 w=29 pixels=63 color=1 tolerance=35
+HIT x=94 y=104 h=34 m=90 sent=221
+t=1726890 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=90 found=1 sent=221
+TARGET found=1 x=94 y=104 h=34 w=30 pixels=70 color=1 tolerance=35
+HIT x=94 y=104 h=34 m=91 sent=222
+TARGET found=1 x=94 y=104 h=34 w=29 pixels=69 color=1 tolerance=35
+HIT x=94 y=104 h=34 m=97 sent=223
+t=1727171 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=97 found=1 sent=223
+TARGET found=1 x=91 y=105 h=29 w=29 pixels=67 color=1 tolerance=35
+HIT x=91 y=105 h=29 m=100 sent=224
+TARGET found=1 x=91 y=113 h=28 w=29 pixels=75 color=1 tolerance=35
+HIT x=91 y=113 h=28 m=113 sent=225
+t=1727625 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=113 found=1 sent=225
+TARGET found=1 x=174 y=101 h=17 w=9 pixels=27 color=1 tolerance=35
+HIT x=174 y=101 h=17 m=27 sent=226
+TARGET found=1 x=153 y=97 h=41 w=41 pixels=131 color=1 tolerance=35
+HIT x=153 y=97 h=41 m=131 sent=227
+t=1727937 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=131 found=1 sent=227
+TARGET found=1 x=145 y=102 h=34 w=37 pixels=132 color=1 tolerance=35
+HIT x=145 y=102 h=34 m=145 sent=228
+TARGET found=1 x=143 y=102 h=39 w=33 pixels=125 color=1 tolerance=35
+HIT x=143 y=102 h=39 m=150 sent=229
+t=1728312 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=150 found=1 sent=229
+TARGET found=1 x=113 y=104 h=38 w=33 pixels=110 color=1 tolerance=35
+HIT x=113 y=104 h=38 m=146 sent=230
+TARGET found=1 x=103 y=105 h=37 w=44 pixels=122 color=1 tolerance=35
+HIT x=103 y=105 h=37 m=122 sent=231
+TARGET found=1 x=89 y=106 h=36 w=36 pixels=98 color=1 tolerance=35
+HIT x=89 y=106 h=36 m=125 sent=232
+TARGET found=1 x=87 y=105 h=38 w=42 pixels=146 color=1 tolerance=35
+HIT x=87 y=105 h=38 m=146 sent=233
+t=1728765 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=146 found=1 sent=233
+TARGET found=1 x=86 y=106 h=39 w=42 pixels=142 color=1 tolerance=35
+HIT x=86 y=106 h=39 m=142 sent=234
+TARGET found=1 x=89 y=107 h=39 w=42 pixels=125 color=1 tolerance=35
+HIT x=89 y=107 h=39 m=128 sent=235
+TARGET found=1 x=92 y=115 h=35 w=43 pixels=153 color=1 tolerance=35
+HIT x=92 y=115 h=35 m=157 sent=236
+t=1729031 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=157 found=1 sent=236
+TARGET found=1 x=92 y=101 h=41 w=43 pixels=135 color=1 tolerance=35
+HIT x=92 y=101 h=41 m=135 sent=237
+TARGET found=1 x=93 y=103 h=35 w=42 pixels=153 color=1 tolerance=35
+HIT x=93 y=103 h=35 m=157 sent=238
+t=1729281 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=157 found=1 sent=238
+TARGET found=1 x=87 y=104 h=38 w=41 pixels=131 color=1 tolerance=35
+HIT x=87 y=104 h=38 m=133 sent=239
+TARGET found=1 x=90 y=105 h=38 w=42 pixels=129 color=1 tolerance=35
+HIT x=90 y=105 h=38 m=130 sent=240
+t=1729640 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=130 found=1 sent=240
+TARGET found=1 x=90 y=105 h=38 w=42 pixels=133 color=1 tolerance=35
+HIT x=90 y=105 h=38 m=134 sent=241
+TARGET found=1 x=90 y=105 h=36 w=42 pixels=122 color=1 tolerance=35
+HIT x=90 y=105 h=36 m=123 sent=242
+TARGET found=1 x=91 y=106 h=37 w=42 pixels=126 color=1 tolerance=35
+TARGET found=1 x=93 y=106 h=37 w=42 pixels=147 color=1 tolerance=35
+HIT x=93 y=106 h=37 m=150 sent=244
+TARGET found=1 x=92 y=105 h=35 w=42 pixels=135 color=1 tolerance=35
+TARGET found=1 x=78 y=106 h=37 w=37 pixels=107 color=1 tolerance=35
+HIT x=78 y=106 h=37 m=128 sent=245
+t=1729968 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=128 found=1 sent=245
+TARGET found=1 x=78 y=105 h=36 w=38 pixels=110 color=1 tolerance=35
+HIT x=78 y=105 h=36 m=134 sent=246
+t=1730296 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=134 found=1 sent=246
+INPUT event=up button=2
+TARGET found=1 x=90 y=105 h=37 w=37 pixels=119 color=1 tolerance=35
+HIT x=90 y=105 h=37 m=124 sent=247
+TARGET found=1 x=75 y=104 h=37 w=32 pixels=98 color=1 tolerance=35
+TARGET found=1 x=109 y=106 h=45 w=27 pixels=70 color=1 tolerance=35
+TARGET found=1 x=106 y=107 h=38 w=34 pixels=85 color=1 tolerance=35
+t=1730609 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=153 found=1 sent=247
+TARGET found=1 x=106 y=107 h=40 w=35 pixels=83 color=1 tolerance=35
+INPUT event=down button=2
+TARGET found=1 x=103 y=107 h=38 w=36 pixels=90 color=1 tolerance=35
+TARGET found=1 x=104 y=104 h=31 w=36 pixels=74 color=1 tolerance=35
+HIT x=104 y=104 h=31 m=152 sent=248
+t=1730937 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=152 found=1 sent=248
+TARGET found=1 x=103 y=107 h=38 w=36 pixels=91 color=1 tolerance=35
+HIT x=103 y=107 h=38 m=149 sent=249
+TARGET found=1 x=99 y=107 h=39 w=35 pixels=78 color=1 tolerance=35
+TARGET found=1 x=99 y=108 h=41 w=35 pixels=79 color=1 tolerance=35
+HIT x=99 y=108 h=41 m=151 sent=251
+TARGET found=1 x=93 y=107 h=44 w=35 pixels=84 color=1 tolerance=35
+HIT x=93 y=107 h=44 m=162 sent=252
+t=1731187 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=162 found=1 sent=252
+TARGET found=1 x=93 y=105 h=39 w=35 pixels=77 color=1 tolerance=35
+TARGET found=1 x=93 y=107 h=38 w=35 pixels=84 color=1 tolerance=35
+HIT x=93 y=107 h=38 m=168 sent=253
+TARGET found=1 x=92 y=106 h=42 w=35 pixels=79 color=1 tolerance=35
+HIT x=92 y=106 h=42 m=159 sent=254
+t=1731531 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=159 found=1 sent=254
+TARGET found=1 x=92 y=105 h=38 w=35 pixels=71 color=1 tolerance=35
+HIT x=92 y=105 h=38 m=154 sent=255
+TARGET found=1 x=93 y=107 h=38 w=36 pixels=79 color=1 tolerance=35
+TARGET found=1 x=93 y=107 h=37 w=36 pixels=79 color=1 tolerance=35
+HIT x=93 y=107 h=37 m=159 sent=257
+t=1731781 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=159 found=1 sent=257
+TARGET found=1 x=92 y=106 h=42 w=35 pixels=83 color=1 tolerance=35
+HIT x=92 y=106 h=42 m=160 sent=258
+TARGET found=1 x=92 y=105 h=39 w=35 pixels=80 color=1 tolerance=35
+HIT x=92 y=105 h=39 m=159 sent=259
+TARGET found=1 x=93 y=107 h=37 w=35 pixels=90 color=1 tolerance=35
+TARGET found=1 x=168 y=107 h=38 w=26 pixels=109 color=1 tolerance=35
+HIT x=168 y=107 h=38 m=109 sent=261
+t=1732031 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=109 found=1 sent=261
+TARGET found=1 x=136 y=102 h=39 w=29 pixels=88 color=1 tolerance=35
+HIT x=136 y=102 h=39 m=88 sent=262
+TARGET found=1 x=117 y=105 h=37 w=27 pixels=93 color=1 tolerance=35
+HIT x=117 y=105 h=37 m=94 sent=263
+t=1732406 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=94 found=1 sent=263
+TARGET found=1 x=107 y=105 h=38 w=28 pixels=83 color=1 tolerance=35
+HIT x=107 y=105 h=38 m=84 sent=264
+TARGET found=1 x=107 y=105 h=35 w=28 pixels=85 color=1 tolerance=35
+HIT x=107 y=105 h=35 m=87 sent=265
+TARGET found=1 x=95 y=105 h=37 w=28 pixels=68 color=1 tolerance=35
+TARGET found=1 x=94 y=106 h=36 w=27 pixels=82 color=1 tolerance=35
+HIT x=94 y=106 h=36 m=83 sent=267
+t=1732750 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=83 found=1 sent=267
+TARGET found=1 x=93 y=105 h=36 w=27 pixels=78 color=1 tolerance=35
+TARGET found=1 x=93 y=104 h=36 w=27 pixels=77 color=1 tolerance=35
+TARGET found=1 x=93 y=105 h=35 w=28 pixels=66 color=1 tolerance=35
+TARGET found=1 x=94 y=106 h=38 w=28 pixels=66 color=1 tolerance=35
+HIT x=94 y=106 h=38 m=67 sent=268
+TARGET found=1 x=94 y=106 h=38 w=28 pixels=65 color=1 tolerance=35
+t=1733031 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=65 found=1 sent=268
+TARGET found=1 x=94 y=105 h=33 w=27 pixels=68 color=1 tolerance=35
+HIT x=94 y=105 h=33 m=71 sent=269
+TARGET found=1 x=92 y=106 h=37 w=29 pixels=76 color=1 tolerance=35
+TARGET found=1 x=92 y=107 h=37 w=29 pixels=79 color=1 tolerance=35
+HIT x=92 y=107 h=37 m=80 sent=271
+TARGET found=1 x=93 y=105 h=35 w=28 pixels=85 color=1 tolerance=35
+TARGET found=1 x=93 y=105 h=35 w=28 pixels=85 color=1 tolerance=35
+TARGET found=1 x=93 y=105 h=35 w=27 pixels=71 color=1 tolerance=35
+HIT x=93 y=105 h=35 m=71 sent=272
+TARGET found=1 x=93 y=105 h=37 w=28 pixels=72 color=1 tolerance=35
+TARGET found=1 x=93 y=105 h=37 w=28 pixels=71 color=1 tolerance=35
+t=1733281 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=72 found=1 sent=272
+TARGET found=1 x=93 y=105 h=37 w=28 pixels=71 color=1 tolerance=35
+TARGET found=1 x=93 y=105 h=37 w=28 pixels=67 color=1 tolerance=35
+t=1733609 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=272
+t=1733859 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=272
+t=1734125 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=272
+INPUT event=up button=2
+t=1734390 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=272
+t=1734703 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=272
+t=1734984 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=272
+t=1735265 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=272
+t=1735546 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=272
+t=1735796 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=272
+t=1736046 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=272
+t=1736296 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=272
+t=1736562 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=272
+t=1736812 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=272
+t=1737062 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=272
+t=1737312 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=272
+t=1737875 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=272
+t=1738125 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=272
+t=1738390 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=272
+t=1738640 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=272
+t=1738890 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=272
+t=1739140 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=272
+t=1739453 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=272
+t=1739750 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=35 m=0 found=0 sent=272
+t=1740046 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=34 m=0 found=0 sent=272
+t=1740343 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=33 m=0 found=0 sent=272
+t=1740609 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=31 m=0 found=0 sent=272
+t=1741031 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=31 m=0 found=0 sent=272
+t=1741296 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1741828 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=29 m=0 found=0 sent=272
+t=1742125 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1742562 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1742828 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1743078 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1743328 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1743640 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1743890 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1744500 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1744750 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1745000 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1745437 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1745750 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1746000 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1746375 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1746640 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1746906 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1747156 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1747500 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1747765 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1748125 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1748437 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1748687 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1748953 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1749468 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1749750 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+t=1750093 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=272
+TARGET found=1 x=6 y=107 h=18 w=4 pixels=10 color=1 tolerance=35
+t=1750359 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=10 found=1 sent=272
+TARGET found=1 x=15 y=101 h=43 w=20 pixels=58 color=1 tolerance=35
+INPUT event=down button=2
+TARGET found=1 x=34 y=102 h=40 w=42 pixels=141 color=1 tolerance=35
+TARGET found=1 x=42 y=103 h=41 w=30 pixels=101 color=1 tolerance=35
+HIT x=42 y=103 h=41 m=149 sent=273
+t=1750796 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=149 found=1 sent=273
+TARGET found=1 x=62 y=100 h=44 w=38 pixels=126 color=1 tolerance=35
+HIT x=62 y=100 h=44 m=148 sent=274
+TARGET found=1 x=91 y=105 h=35 w=29 pixels=97 color=1 tolerance=35
+HIT x=91 y=105 h=35 m=152 sent=275
+t=1751218 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=152 found=1 sent=275
+TARGET found=1 x=97 y=103 h=40 w=38 pixels=132 color=1 tolerance=35
+HIT x=97 y=103 h=40 m=153 sent=276
+t=1751562 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=153 found=1 sent=276
+TARGET found=1 x=99 y=104 h=41 w=42 pixels=152 color=1 tolerance=35
+HIT x=99 y=104 h=41 m=158 sent=277
+TARGET found=1 x=89 y=106 h=38 w=39 pixels=120 color=1 tolerance=35
+HIT x=89 y=106 h=38 m=145 sent=278
+TARGET found=1 x=87 y=106 h=40 w=42 pixels=131 color=1 tolerance=35
+HIT x=87 y=106 h=40 m=144 sent=279
+INPUT event=up button=2
+TARGET found=1 x=94 y=104 h=44 w=37 pixels=123 color=1 tolerance=35
+HIT x=94 y=104 h=44 m=144 sent=280
+t=1751812 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=144 found=1 sent=280
+TARGET found=1 x=93 y=104 h=38 w=41 pixels=124 color=1 tolerance=35
+TARGET found=1 x=105 y=100 h=43 w=32 pixels=111 color=1 tolerance=35
+TARGET found=1 x=108 y=100 h=40 w=41 pixels=132 color=1 tolerance=35
+t=1752187 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=155 found=1 sent=280
+TARGET found=1 x=108 y=100 h=40 w=41 pixels=135 color=1 tolerance=35
+TARGET found=1 x=99 y=89 h=46 w=40 pixels=138 color=1 tolerance=35
+TARGET found=1 x=97 y=87 h=48 w=43 pixels=160 color=1 tolerance=35
+t=1752546 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=161 found=1 sent=280
+TARGET found=1 x=95 y=85 h=52 w=41 pixels=156 color=1 tolerance=35
+TARGET found=1 x=92 y=83 h=50 w=41 pixels=153 color=1 tolerance=35
+t=1752796 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=160 found=1 sent=280
+TARGET found=1 x=76 y=84 h=51 w=29 pixels=104 color=1 tolerance=35
+TARGET found=1 x=72 y=81 h=50 w=35 pixels=123 color=1 tolerance=35
+TARGET found=1 x=68 y=83 h=51 w=35 pixels=109 color=1 tolerance=35
+TARGET found=1 x=63 y=84 h=47 w=31 pixels=89 color=1 tolerance=35
+t=1753046 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=126 found=1 sent=280
+TARGET found=1 x=66 y=95 h=32 w=43 pixels=95 color=1 tolerance=35
+TARGET found=1 x=47 y=102 h=27 w=12 pixels=15 color=1 tolerance=35
+TARGET found=1 x=70 y=104 h=42 w=42 pixels=138 color=1 tolerance=35
+t=1753296 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=173 found=1 sent=280
+TARGET found=1 x=86 y=101 h=48 w=38 pixels=105 color=1 tolerance=35
+TARGET found=1 x=92 y=99 h=43 w=46 pixels=110 color=1 tolerance=35
+TARGET found=1 x=94 y=100 h=43 w=49 pixels=124 color=1 tolerance=35
+TARGET found=1 x=88 y=99 h=45 w=42 pixels=110 color=1 tolerance=35
+TARGET found=1 x=79 y=101 h=41 w=38 pixels=109 color=1 tolerance=35
+t=1753609 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=149 found=1 sent=280
+INPUT event=down button=2
+TARGET found=1 x=77 y=100 h=47 w=51 pixels=128 color=1 tolerance=35
+TARGET found=1 x=81 y=99 h=42 w=38 pixels=106 color=1 tolerance=35
+HIT x=81 y=99 h=42 m=159 sent=281
+t=1753906 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=159 found=1 sent=281
+TARGET found=1 x=85 y=99 h=40 w=48 pixels=122 color=1 tolerance=35
+HIT x=85 y=99 h=40 m=155 sent=282
+TARGET found=1 x=95 y=105 h=39 w=46 pixels=126 color=1 tolerance=35
+HIT x=95 y=105 h=39 m=167 sent=283
+t=1754187 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=167 found=1 sent=283
+TARGET found=1 x=100 y=106 h=40 w=52 pixels=125 color=1 tolerance=35
+HIT x=100 y=106 h=40 m=154 sent=284
+TARGET found=1 x=96 y=103 h=40 w=45 pixels=117 color=1 tolerance=35
+HIT x=96 y=103 h=40 m=147 sent=285
+TARGET found=1 x=92 y=106 h=39 w=45 pixels=123 color=1 tolerance=35
+HIT x=92 y=106 h=39 m=160 sent=286
+TARGET found=1 x=82 y=107 h=45 w=42 pixels=134 color=1 tolerance=35
+HIT x=82 y=107 h=45 m=158 sent=287
+t=1754546 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=158 found=1 sent=287
+TARGET found=1 x=83 y=103 h=41 w=42 pixels=115 color=1 tolerance=35
+HIT x=83 y=103 h=41 m=162 sent=288
+TARGET found=1 x=101 y=102 h=38 w=32 pixels=84 color=1 tolerance=35
+HIT x=101 y=102 h=38 m=158 sent=289
+TARGET found=1 x=103 y=106 h=39 w=50 pixels=128 color=1 tolerance=35
+HIT x=103 y=106 h=39 m=157 sent=290
+t=1754828 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=157 found=1 sent=290
+TARGET found=1 x=93 y=106 h=44 w=40 pixels=129 color=1 tolerance=35
+TARGET found=1 x=93 y=104 h=41 w=46 pixels=116 color=1 tolerance=35
+HIT x=93 y=104 h=41 m=144 sent=291
+TARGET found=1 x=94 y=104 h=41 w=46 pixels=115 color=1 tolerance=35
+HIT x=94 y=104 h=41 m=147 sent=292
+t=1755093 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=147 found=1 sent=292
+TARGET found=1 x=92 y=105 h=39 w=45 pixels=118 color=1 tolerance=35
+TARGET found=1 x=88 y=104 h=42 w=42 pixels=134 color=1 tolerance=35
+HIT x=88 y=104 h=42 m=163 sent=294
+TARGET found=1 x=91 y=105 h=41 w=50 pixels=119 color=1 tolerance=35
+HIT x=91 y=105 h=41 m=149 sent=295
+TARGET found=1 x=91 y=105 h=41 w=50 pixels=122 color=1 tolerance=35
+HIT x=91 y=105 h=41 m=151 sent=296
+t=1755390 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=151 found=1 sent=296
+TARGET found=1 x=91 y=105 h=41 w=49 pixels=132 color=1 tolerance=35
+TARGET found=1 x=96 y=113 h=35 w=47 pixels=135 color=1 tolerance=35
+HIT x=96 y=113 h=35 m=190 sent=298
+TARGET found=1 x=95 y=114 h=39 w=47 pixels=130 color=1 tolerance=35
+HIT x=95 y=114 h=39 m=168 sent=299
+TARGET found=1 x=86 y=99 h=49 w=42 pixels=101 color=1 tolerance=35
+HIT x=86 y=99 h=49 m=161 sent=300
+TARGET found=1 x=78 y=98 h=45 w=45 pixels=126 color=1 tolerance=35
+HIT x=78 y=98 h=45 m=152 sent=301
+t=1755671 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=152 found=1 sent=301
+TARGET found=1 x=80 y=101 h=44 w=49 pixels=120 color=1 tolerance=35
+HIT x=80 y=101 h=44 m=141 sent=302
+t=1755921 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=141 found=1 sent=302
+TARGET found=1 x=92 y=104 h=41 w=41 pixels=94 color=1 tolerance=35
+HIT x=92 y=104 h=41 m=138 sent=303
+TARGET found=1 x=119 y=111 h=23 w=27 pixels=44 color=1 tolerance=35
+HIT x=119 y=111 h=23 m=84 sent=304
+TARGET found=1 x=115 y=110 h=36 w=30 pixels=81 color=1 tolerance=35
+HIT x=115 y=110 h=36 m=104 sent=305
+t=1756406 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=104 found=1 sent=305
+TARGET found=1 x=102 y=103 h=37 w=30 pixels=108 color=1 tolerance=35
+HIT x=102 y=103 h=37 m=108 sent=306
+TARGET found=1 x=58 y=93 h=51 w=27 pixels=120 color=1 tolerance=35
+HIT x=58 y=93 h=51 m=146 sent=307
+TARGET found=1 x=61 y=93 h=40 w=36 pixels=119 color=1 tolerance=35
+HIT x=61 y=93 h=40 m=122 sent=308
+TARGET found=1 x=92 y=106 h=34 w=31 pixels=91 color=1 tolerance=35
+HIT x=92 y=106 h=34 m=104 sent=309
+TARGET found=1 x=123 y=116 h=34 w=32 pixels=91 color=1 tolerance=35
+HIT x=123 y=116 h=34 m=149 sent=310
+t=1756671 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=149 found=1 sent=310
+TARGET found=1 x=96 y=104 h=47 w=27 pixels=93 color=1 tolerance=35
+HIT x=96 y=104 h=47 m=110 sent=311
+TARGET found=1 x=88 y=105 h=39 w=37 pixels=77 color=1 tolerance=35
+HIT x=88 y=105 h=39 m=83 sent=312
+TARGET found=1 x=95 y=104 h=37 w=37 pixels=84 color=1 tolerance=35
+HIT x=95 y=104 h=37 m=89 sent=313
+t=1756953 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=89 found=1 sent=313
+TARGET found=1 x=9 y=105 h=26 w=10 pixels=30 color=1 tolerance=35
+HIT x=9 y=105 h=26 m=30 sent=314
+t=1757406 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=30 found=1 sent=314
+TARGET found=1 x=54 y=101 h=53 w=27 pixels=65 color=1 tolerance=35
+HIT x=54 y=101 h=53 m=175 sent=315
+TARGET found=1 x=84 y=102 h=42 w=33 pixels=92 color=1 tolerance=35
+HIT x=84 y=102 h=42 m=196 sent=316
+t=1757656 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=196 found=1 sent=316
+TARGET found=1 x=104 y=106 h=44 w=32 pixels=87 color=1 tolerance=35
+HIT x=104 y=106 h=44 m=183 sent=317
+TARGET found=1 x=113 y=108 h=41 w=33 pixels=97 color=1 tolerance=35
+TARGET found=1 x=106 y=106 h=46 w=53 pixels=163 color=1 tolerance=35
+HIT x=106 y=106 h=46 m=188 sent=319
+TARGET found=1 x=101 y=107 h=41 w=47 pixels=149 color=1 tolerance=35
+HIT x=101 y=107 h=41 m=195 sent=320
+TARGET found=1 x=95 y=105 h=44 w=53 pixels=154 color=1 tolerance=35
+HIT x=95 y=105 h=44 m=177 sent=321
+t=1757921 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=177 found=1 sent=321
+TARGET found=1 x=89 y=104 h=43 w=46 pixels=137 color=1 tolerance=35
+HIT x=89 y=104 h=43 m=183 sent=322
+TARGET found=1 x=74 y=106 h=40 w=34 pixels=123 color=1 tolerance=35
+HIT x=74 y=106 h=40 m=208 sent=323
+TARGET found=1 x=81 y=105 h=43 w=53 pixels=225 color=1 tolerance=35
+HIT x=81 y=105 h=43 m=324 sent=324
+TARGET found=1 x=85 y=102 h=44 w=53 pixels=172 color=1 tolerance=35
+HIT x=85 y=102 h=44 m=227 sent=325
+t=1758218 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=227 found=1 sent=325
+TARGET found=1 x=86 y=113 h=29 w=46 pixels=119 color=1 tolerance=35
+HIT x=86 y=113 h=29 m=267 sent=326
+TARGET found=1 x=93 y=101 h=43 w=43 pixels=105 color=1 tolerance=35
+HIT x=93 y=101 h=43 m=231 sent=327
+TARGET found=1 x=97 y=100 h=42 w=49 pixels=151 color=1 tolerance=35
+HIT x=97 y=100 h=42 m=254 sent=328
+t=1758500 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=254 found=1 sent=328
+TARGET found=1 x=97 y=98 h=43 w=51 pixels=123 color=1 tolerance=35
+HIT x=97 y=98 h=43 m=213 sent=329
+TARGET found=1 x=100 y=107 h=35 w=53 pixels=163 color=1 tolerance=35
+TARGET found=1 x=97 y=111 h=39 w=53 pixels=163 color=1 tolerance=35
+HIT x=97 y=111 h=39 m=235 sent=331
+TARGET found=1 x=96 y=107 h=44 w=53 pixels=161 color=1 tolerance=35
+HIT x=96 y=107 h=44 m=227 sent=332
+t=1758859 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=227 found=1 sent=332
+TARGET found=1 x=89 y=102 h=50 w=53 pixels=148 color=1 tolerance=35
+HIT x=89 y=102 h=50 m=212 sent=333
+TARGET found=1 x=84 y=99 h=47 w=53 pixels=159 color=1 tolerance=35
+HIT x=84 y=99 h=47 m=209 sent=334
+TARGET found=1 x=86 y=97 h=44 w=53 pixels=140 color=1 tolerance=35
+TARGET found=1 x=83 y=106 h=38 w=53 pixels=148 color=1 tolerance=35
+HIT x=83 y=106 h=38 m=221 sent=336
+TARGET found=1 x=86 y=113 h=32 w=46 pixels=120 color=1 tolerance=35
+HIT x=86 y=113 h=32 m=228 sent=337
+TARGET found=1 x=97 y=105 h=43 w=36 pixels=111 color=1 tolerance=35
+HIT x=97 y=105 h=43 m=275 sent=338
+TARGET found=1 x=122 y=112 h=39 w=35 pixels=153 color=1 tolerance=35
+HIT x=122 y=112 h=39 m=287 sent=339
+t=1759312 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=287 found=1 sent=339
+TARGET found=1 x=100 y=104 h=50 w=28 pixels=159 color=1 tolerance=35
+HIT x=100 y=104 h=50 m=222 sent=340
+TARGET found=1 x=88 y=101 h=46 w=36 pixels=117 color=1 tolerance=35
+HIT x=88 y=101 h=46 m=132 sent=341
+TARGET found=1 x=86 y=101 h=42 w=44 pixels=122 color=1 tolerance=35
+HIT x=86 y=101 h=42 m=130 sent=342
+t=1759625 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=130 found=1 sent=342
+TARGET found=1 x=160 y=115 h=44 w=27 pixels=91 color=1 tolerance=35
+TARGET found=1 x=90 y=103 h=48 w=26 pixels=106 color=1 tolerance=35
+HIT x=90 y=103 h=48 m=127 sent=344
+TARGET found=1 x=89 y=102 h=41 w=34 pixels=89 color=1 tolerance=35
+HIT x=89 y=102 h=41 m=89 sent=345
+t=1759906 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=89 found=1 sent=345
+TARGET found=1 x=95 y=105 h=34 w=34 pixels=84 color=1 tolerance=35
+HIT x=95 y=105 h=34 m=89 sent=346
+TARGET found=1 x=95 y=106 h=36 w=34 pixels=86 color=1 tolerance=35
+HIT x=95 y=106 h=36 m=91 sent=347
+TARGET found=1 x=18 y=102 h=46 w=27 pixels=81 color=1 tolerance=35
+TARGET found=1 x=65 y=105 h=44 w=31 pixels=85 color=1 tolerance=35
+HIT x=65 y=105 h=44 m=116 sent=349
+t=1760609 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=116 found=1 sent=349
+TARGET found=1 x=98 y=105 h=43 w=33 pixels=81 color=1 tolerance=35
+HIT x=98 y=105 h=43 m=105 sent=350
+TARGET found=1 x=122 y=107 h=44 w=32 pixels=92 color=1 tolerance=35
+HIT x=122 y=107 h=44 m=171 sent=351
+TARGET found=1 x=94 y=105 h=43 w=32 pixels=96 color=1 tolerance=35
+HIT x=94 y=105 h=43 m=114 sent=352
+t=1761000 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=352
+INPUT event=up button=2
+t=1761453 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=352
+TARGET found=1 x=132 y=78 h=41 w=27 pixels=100 color=1 tolerance=35
+TARGET found=1 x=125 y=71 h=38 w=33 pixels=101 color=1 tolerance=35
+t=1761734 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=108 found=1 sent=352
+TARGET found=1 x=124 y=60 h=31 w=35 pixels=71 color=1 tolerance=35
+TARGET found=1 x=124 y=53 h=43 w=29 pixels=109 color=1 tolerance=35
+t=1762000 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=123 found=1 sent=352
+TARGET found=1 x=81 y=76 h=37 w=33 pixels=103 color=1 tolerance=35
+TARGET found=1 x=60 y=78 h=38 w=31 pixels=85 color=1 tolerance=35
+t=1762281 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=113 found=1 sent=352
+TARGET found=1 x=59 y=79 h=39 w=32 pixels=110 color=1 tolerance=35
+TARGET found=1 x=69 y=75 h=50 w=38 pixels=122 color=1 tolerance=35
+TARGET found=1 x=73 y=66 h=39 w=42 pixels=131 color=1 tolerance=35
+t=1762625 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=149 found=1 sent=352
+TARGET found=1 x=76 y=60 h=44 w=44 pixels=135 color=1 tolerance=35
+TARGET found=1 x=77 y=53 h=44 w=45 pixels=137 color=1 tolerance=35
+TARGET found=1 x=80 y=76 h=27 w=36 pixels=112 color=1 tolerance=35
+TARGET found=1 x=84 y=88 h=37 w=44 pixels=128 color=1 tolerance=35
+t=1763000 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=145 found=1 sent=352
+INPUT event=down button=2
+TARGET found=1 x=85 y=91 h=42 w=46 pixels=129 color=1 tolerance=35
+TARGET found=1 x=87 y=94 h=45 w=43 pixels=136 color=1 tolerance=35
+HIT x=87 y=94 h=45 m=145 sent=353
+t=1763250 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=145 found=1 sent=353
+TARGET found=1 x=88 y=98 h=42 w=46 pixels=123 color=1 tolerance=35
+HIT x=88 y=98 h=42 m=129 sent=354
+TARGET found=1 x=88 y=98 h=42 w=46 pixels=127 color=1 tolerance=35
+HIT x=88 y=98 h=42 m=132 sent=355
+TARGET found=1 x=162 y=109 h=38 w=27 pixels=45 color=1 tolerance=35
+HIT x=162 y=109 h=38 m=62 sent=356
+TARGET found=1 x=102 y=108 h=50 w=27 pixels=68 color=1 tolerance=35
+HIT x=102 y=108 h=50 m=118 sent=357
+t=1764156 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=118 found=1 sent=357
+TARGET found=1 x=70 y=103 h=51 w=31 pixels=86 color=1 tolerance=35
+HIT x=70 y=103 h=51 m=141 sent=358
+TARGET found=1 x=84 y=103 h=42 w=42 pixels=75 color=1 tolerance=35
+HIT x=84 y=103 h=42 m=113 sent=359
+TARGET found=1 x=12 y=122 h=15 w=6 pixels=23 color=1 tolerance=35
+HIT x=12 y=122 h=15 m=23 sent=360
+t=1764421 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=23 found=1 sent=360
+TARGET found=1 x=73 y=86 h=51 w=29 pixels=115 color=1 tolerance=35
+HIT x=73 y=86 h=51 m=168 sent=361
+t=1764687 en=1 pz=0 vk=6 held=1 tog=0 fov=185 color=1 tol=35 bo=30 m=168 found=1 sent=361
+INPUT event=up button=2
+TARGET found=1 x=97 y=102 h=38 w=33 pixels=122 color=1 tolerance=35
+HIT x=97 y=102 h=38 m=147 sent=362
+TARGET found=1 x=95 y=106 h=40 w=45 pixels=130 color=1 tolerance=35
+TARGET found=1 x=95 y=107 h=43 w=45 pixels=140 color=1 tolerance=35
+t=1765015 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=144 found=1 sent=362
+TARGET found=1 x=94 y=107 h=43 w=45 pixels=140 color=1 tolerance=35
+INPUT event=down button=2
+INPUT event=up button=2
+t=1765765 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1766203 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1766500 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1766984 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1767515 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1767781 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1768031 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1768281 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1768531 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1768781 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1769031 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1769281 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1769531 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1769781 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1770171 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1770421 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1770671 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1770921 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1771171 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=2 found=0 sent=362
+t=1771421 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=2 found=0 sent=362
+t=1771671 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1771921 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1772171 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1772562 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1772828 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1773078 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1773375 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1773625 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1773875 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1774203 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1774484 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1774734 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1774984 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1775265 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1775515 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1775765 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1776015 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1776265 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1776515 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1776765 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1777015 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1777312 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1777625 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1777890 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1779062 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1779453 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1779734 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1779984 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1780234 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1780484 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1780734 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1780984 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1781234 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1781484 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1781796 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1782078 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1782328 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1782625 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1782875 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1783156 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1783406 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1783656 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1783921 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1784187 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1784484 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1784734 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1785000 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1785250 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1785609 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1786265 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1786515 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1786765 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1787015 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1787265 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1787515 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1787796 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1788390 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1788796 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1789390 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1789687 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1790078 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1790906 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1791218 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1791468 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1791718 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1791968 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1792218 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1792468 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1792812 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1793062 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1793312 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1793609 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1793859 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1794109 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1794359 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1794609 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1794859 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1795140 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1795390 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1795640 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1795890 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1796140 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1796390 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1796640 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1796921 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1797187 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1797593 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1797906 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1798234 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1798500 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1798750 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1799000 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1799250 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1799500 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1799859 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1800109 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1800359 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1800765 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1801062 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1801312 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1801656 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1801906 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1802156 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1802406 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1802703 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1802968 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1803218 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1803500 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1803796 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1804046 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1804500 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1804859 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1805125 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1805531 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1806093 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1806468 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1806765 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1807031 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1807359 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1807609 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1807906 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1808203 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1808468 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1808718 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1808968 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1809218 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1809500 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1809750 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1810000 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1810500 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1810750 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1811093 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1811343 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1811593 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1811843 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1812093 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1812343 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1812593 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1812843 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1813109 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1813359 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1813609 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1813875 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1814140 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1814390 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1814718 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1814968 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1815218 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1815484 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1815765 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1816062 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1816312 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1816609 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1816859 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1817250 en=1 pz=0 vk=6 held=0 tog=0 fov=185 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1817500 en=1 pz=0 vk=6 held=0 tog=0 fov=179 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1817765 en=1 pz=0 vk=6 held=0 tog=0 fov=118 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1818140 en=1 pz=0 vk=6 held=0 tog=0 fov=112 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1818500 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1818765 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1819109 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1819437 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1819687 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1820031 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1820359 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1820937 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1821265 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=362
+TARGET found=1 x=85 y=60 h=31 w=18 pixels=29 color=1 tolerance=35
+t=1821562 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=29 found=1 sent=362
+TARGET found=1 x=89 y=57 h=18 w=8 pixels=13 color=1 tolerance=35
+t=1821843 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=13 found=1 sent=362
+INPUT event=down button=2
+t=1822125 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1822453 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=362
+t=1822812 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=362
+TARGET found=1 x=86 y=50 h=16 w=10 pixels=13 color=1 tolerance=35
+HIT x=86 y=50 h=16 m=13 sent=363
+TARGET found=1 x=85 y=51 h=21 w=14 pixels=24 color=1 tolerance=35
+HIT x=85 y=51 h=21 m=24 sent=364
+TARGET found=1 x=30 y=60 h=51 w=32 pixels=81 color=1 tolerance=35
+HIT x=30 y=60 h=51 m=121 sent=365
+t=1823093 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=121 found=1 sent=365
+TARGET found=1 x=36 y=59 h=42 w=53 pixels=152 color=1 tolerance=35
+HIT x=36 y=59 h=42 m=181 sent=366
+TARGET found=1 x=63 y=68 h=38 w=34 pixels=103 color=1 tolerance=35
+HIT x=63 y=68 h=38 m=140 sent=367
+TARGET found=1 x=53 y=60 h=49 w=48 pixels=139 color=1 tolerance=35
+HIT x=53 y=60 h=49 m=219 sent=368
+t=1823406 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=219 found=1 sent=368
+INPUT event=up button=2
+TARGET found=1 x=42 y=56 h=48 w=43 pixels=125 color=1 tolerance=35
+HIT x=42 y=56 h=48 m=223 sent=369
+TARGET found=1 x=36 y=63 h=31 w=42 pixels=112 color=1 tolerance=35
+t=1823656 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=166 found=1 sent=369
+TARGET found=1 x=21 y=62 h=38 w=34 pixels=88 color=1 tolerance=35
+TARGET found=1 x=26 y=61 h=42 w=45 pixels=132 color=1 tolerance=35
+t=1823921 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=142 found=1 sent=369
+INPUT event=down button=2
+TARGET found=1 x=27 y=61 h=42 w=46 pixels=131 color=1 tolerance=35
+TARGET found=1 x=32 y=61 h=32 w=42 pixels=128 color=1 tolerance=35
+HIT x=32 y=61 h=32 m=163 sent=370
+TARGET found=1 x=29 y=63 h=41 w=49 pixels=156 color=1 tolerance=35
+HIT x=29 y=63 h=41 m=164 sent=371
+t=1824312 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=164 found=1 sent=371
+TARGET found=1 x=62 y=60 h=50 w=28 pixels=115 color=1 tolerance=35
+HIT x=62 y=60 h=50 m=158 sent=372
+TARGET found=1 x=38 y=64 h=44 w=34 pixels=100 color=1 tolerance=35
+HIT x=38 y=64 h=44 m=150 sent=373
+TARGET found=1 x=33 y=61 h=46 w=44 pixels=128 color=1 tolerance=35
+HIT x=33 y=61 h=46 m=154 sent=374
+t=1824859 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=154 found=1 sent=374
+TARGET found=1 x=31 y=59 h=45 w=47 pixels=132 color=1 tolerance=35
+HIT x=31 y=59 h=45 m=151 sent=375
+t=1825156 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=151 found=1 sent=375
+TARGET found=1 x=71 y=63 h=45 w=30 pixels=96 color=1 tolerance=35
+TARGET found=1 x=64 y=62 h=42 w=46 pixels=146 color=1 tolerance=35
+HIT x=64 y=62 h=42 m=148 sent=377
+TARGET found=1 x=14 y=61 h=33 w=25 pixels=58 color=1 tolerance=35
+HIT x=14 y=61 h=33 m=64 sent=378
+TARGET found=1 x=18 y=55 h=46 w=33 pixels=80 color=1 tolerance=35
+HIT x=18 y=55 h=46 m=80 sent=379
+t=1825406 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=379
+t=1825656 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=379
+INPUT event=up button=2
+t=1825906 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=379
+t=1826203 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=379
+t=1826453 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=379
+t=1826750 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=379
+t=1827031 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=379
+t=1827281 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=379
+t=1827609 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=379
+t=1827937 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=379
+t=1828203 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=379
+TARGET found=1 x=61 y=26 h=27 w=40 pixels=64 color=1 tolerance=35
+TARGET found=1 x=55 y=32 h=43 w=49 pixels=157 color=1 tolerance=35
+t=1828484 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=162 found=1 sent=379
+INPUT event=down button=2
+TARGET found=1 x=50 y=55 h=29 w=45 pixels=90 color=1 tolerance=35
+TARGET found=1 x=50 y=64 h=27 w=44 pixels=93 color=1 tolerance=35
+HIT x=50 y=64 h=27 m=137 sent=380
+TARGET found=1 x=50 y=68 h=37 w=47 pixels=125 color=1 tolerance=35
+HIT x=50 y=68 h=37 m=136 sent=381
+t=1828750 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=136 found=1 sent=381
+TARGET found=1 x=46 y=60 h=48 w=46 pixels=143 color=1 tolerance=35
+HIT x=46 y=60 h=48 m=153 sent=382
+TARGET found=1 x=48 y=59 h=42 w=46 pixels=136 color=1 tolerance=35
+HIT x=48 y=59 h=42 m=152 sent=383
+TARGET found=1 x=67 y=62 h=34 w=16 pixels=56 color=1 tolerance=35
+HIT x=67 y=62 h=34 m=56 sent=384
+TARGET found=1 x=20 y=50 h=38 w=26 pixels=104 color=1 tolerance=35
+HIT x=20 y=50 h=38 m=104 sent=385
+t=1829078 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=104 found=1 sent=385
+INPUT event=up button=2
+TARGET found=1 x=71 y=66 h=32 w=24 pixels=73 color=1 tolerance=35
+HIT x=71 y=66 h=32 m=73 sent=386
+TARGET found=1 x=30 y=57 h=45 w=27 pixels=86 color=1 tolerance=35
+TARGET found=1 x=30 y=57 h=44 w=31 pixels=77 color=1 tolerance=35
+t=1829343 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=77 found=1 sent=386
+INPUT event=down button=2
+TARGET found=1 x=30 y=57 h=44 w=31 pixels=87 color=1 tolerance=35
+TARGET found=1 x=30 y=56 h=39 w=28 pixels=80 color=1 tolerance=35
+HIT x=30 y=56 h=39 m=87 sent=387
+TARGET found=1 x=40 y=60 h=37 w=31 pixels=75 color=1 tolerance=35
+HIT x=40 y=60 h=37 m=80 sent=388
+TARGET found=1 x=57 y=67 h=41 w=28 pixels=97 color=1 tolerance=35
+HIT x=57 y=67 h=41 m=100 sent=389
+TARGET found=1 x=58 y=65 h=36 w=28 pixels=85 color=1 tolerance=35
+HIT x=58 y=65 h=36 m=93 sent=390
+t=1829687 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=93 found=1 sent=390
+TARGET found=1 x=24 y=47 h=46 w=27 pixels=87 color=1 tolerance=35
+TARGET found=1 x=28 y=51 h=45 w=28 pixels=87 color=1 tolerance=35
+HIT x=28 y=51 h=45 m=87 sent=392
+TARGET found=1 x=70 y=70 h=33 w=26 pixels=54 color=1 tolerance=35
+HIT x=70 y=70 h=33 m=56 sent=393
+TARGET found=1 x=72 y=65 h=43 w=27 pixels=100 color=1 tolerance=35
+HIT x=72 y=65 h=43 m=100 sent=394
+INPUT event=up button=2
+TARGET found=1 x=21 y=57 h=42 w=26 pixels=85 color=1 tolerance=35
+HIT x=21 y=57 h=42 m=85 sent=395
+t=1830000 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=85 found=1 sent=395
+TARGET found=1 x=78 y=59 h=40 w=25 pixels=70 color=1 tolerance=35
+TARGET found=1 x=77 y=59 h=36 w=27 pixels=78 color=1 tolerance=35
+t=1830265 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=79 found=1 sent=395
+TARGET found=1 x=78 y=58 h=33 w=26 pixels=60 color=1 tolerance=35
+TARGET found=1 x=78 y=59 h=36 w=26 pixels=71 color=1 tolerance=35
+INPUT event=down button=2
+TARGET found=1 x=78 y=61 h=37 w=26 pixels=64 color=1 tolerance=35
+TARGET found=1 x=78 y=61 h=37 w=26 pixels=64 color=1 tolerance=35
+HIT x=78 y=61 h=37 m=64 sent=396
+TARGET found=1 x=76 y=61 h=39 w=29 pixels=78 color=1 tolerance=35
+HIT x=76 y=61 h=39 m=79 sent=397
+t=1830515 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=79 found=1 sent=397
+TARGET found=1 x=54 y=62 h=39 w=27 pixels=70 color=1 tolerance=35
+HIT x=54 y=62 h=39 m=77 sent=398
+TARGET found=1 x=11 y=54 h=19 w=13 pixels=24 color=1 tolerance=35
+HIT x=11 y=54 h=19 m=24 sent=399
+TARGET found=1 x=63 y=64 h=43 w=27 pixels=78 color=1 tolerance=35
+HIT x=63 y=64 h=43 m=89 sent=400
+TARGET found=1 x=40 y=62 h=40 w=28 pixels=86 color=1 tolerance=35
+HIT x=40 y=62 h=40 m=91 sent=401
+TARGET found=1 x=34 y=60 h=46 w=28 pixels=85 color=1 tolerance=35
+HIT x=34 y=60 h=46 m=85 sent=402
+t=1830765 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=85 found=1 sent=402
+TARGET found=1 x=53 y=50 h=46 w=30 pixels=76 color=1 tolerance=35
+HIT x=53 y=50 h=46 m=76 sent=403
+TARGET found=1 x=64 y=68 h=27 w=30 pixels=64 color=1 tolerance=35
+HIT x=64 y=68 h=27 m=81 sent=404
+TARGET found=1 x=39 y=53 h=42 w=27 pixels=80 color=1 tolerance=35
+HIT x=39 y=53 h=42 m=81 sent=405
+TARGET found=1 x=30 y=46 h=45 w=30 pixels=87 color=1 tolerance=35
+HIT x=30 y=46 h=45 m=89 sent=406
+TARGET found=1 x=72 y=77 h=21 w=21 pixels=34 color=1 tolerance=35
+HIT x=72 y=77 h=21 m=34 sent=407
+t=1831031 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=34 found=1 sent=407
+TARGET found=1 x=68 y=73 h=26 w=28 pixels=57 color=1 tolerance=35
+HIT x=68 y=73 h=26 m=57 sent=408
+TARGET found=1 x=25 y=45 h=30 w=31 pixels=56 color=1 tolerance=35
+HIT x=25 y=45 h=30 m=97 sent=409
+TARGET found=1 x=29 y=29 h=33 w=27 pixels=61 color=1 tolerance=35
+HIT x=29 y=29 h=33 m=75 sent=410
+TARGET found=1 x=66 y=83 h=15 w=12 pixels=23 color=1 tolerance=35
+HIT x=66 y=83 h=15 m=23 sent=411
+t=1831359 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=23 found=1 sent=411
+TARGET found=1 x=66 y=82 h=16 w=21 pixels=32 color=1 tolerance=35
+HIT x=66 y=82 h=16 m=32 sent=412
+TARGET found=1 x=45 y=52 h=34 w=27 pixels=52 color=1 tolerance=35
+t=1831671 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=413
+t=1831937 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=413
+INPUT event=up button=2
+t=1832203 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=413
+t=1832453 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=413
+TARGET found=1 x=24 y=21 h=28 w=24 pixels=38 color=1 tolerance=35
+TARGET found=1 x=32 y=24 h=42 w=30 pixels=80 color=1 tolerance=35
+INPUT event=down button=2
+TARGET found=1 x=33 y=26 h=45 w=32 pixels=87 color=1 tolerance=35
+TARGET found=1 x=36 y=30 h=38 w=32 pixels=82 color=1 tolerance=35
+HIT x=36 y=30 h=38 m=93 sent=414
+t=1832812 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=93 found=1 sent=414
+TARGET found=1 x=44 y=45 h=36 w=32 pixels=72 color=1 tolerance=35
+HIT x=44 y=45 h=36 m=86 sent=415
+TARGET found=1 x=52 y=72 h=27 w=33 pixels=64 color=1 tolerance=35
+HIT x=52 y=72 h=27 m=77 sent=416
+TARGET found=1 x=54 y=75 h=30 w=28 pixels=63 color=1 tolerance=35
+HIT x=54 y=75 h=30 m=63 sent=417
+t=1833171 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=63 found=1 sent=417
+TARGET found=1 x=36 y=22 h=27 w=26 pixels=33 color=1 tolerance=35
+HIT x=36 y=22 h=27 m=42 sent=418
+TARGET found=1 x=36 y=20 h=33 w=28 pixels=43 color=1 tolerance=35
+HIT x=36 y=20 h=33 m=43 sent=419
+t=1833453 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1833734 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+INPUT event=up button=2
+t=1834000 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1834343 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1834828 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1835250 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1835593 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1835859 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1836109 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1836406 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1836656 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1836937 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1837218 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1837500 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1837750 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1838000 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1838250 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1838500 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1838750 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1839000 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1839250 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1839609 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1839859 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1840109 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1840375 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1840625 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1840890 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+t=1841140 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=419
+TARGET found=1 x=53 y=9 h=9 w=27 pixels=13 color=1 tolerance=35
+t=1841406 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=13 found=1 sent=419
+TARGET found=1 x=53 y=9 h=9 w=27 pixels=13 color=1 tolerance=35
+TARGET found=1 x=75 y=26 h=27 w=20 pixels=18 color=1 tolerance=35
+TARGET found=1 x=75 y=32 h=35 w=27 pixels=31 color=1 tolerance=35
+TARGET found=1 x=75 y=33 h=43 w=27 pixels=29 color=1 tolerance=35
+TARGET found=1 x=73 y=36 h=51 w=35 pixels=45 color=1 tolerance=35
+TARGET found=1 x=68 y=38 h=53 w=36 pixels=51 color=1 tolerance=35
+TARGET found=1 x=67 y=35 h=50 w=40 pixels=54 color=1 tolerance=35
+TARGET found=1 x=64 y=33 h=53 w=44 pixels=53 color=1 tolerance=35
+t=1841656 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=68 found=1 sent=419
+TARGET found=1 x=64 y=30 h=43 w=47 pixels=48 color=1 tolerance=35
+TARGET found=1 x=64 y=30 h=51 w=46 pixels=60 color=1 tolerance=35
+TARGET found=1 x=61 y=30 h=47 w=46 pixels=62 color=1 tolerance=35
+TARGET found=1 x=61 y=30 h=47 w=46 pixels=62 color=1 tolerance=35
+TARGET found=1 x=54 y=25 h=50 w=34 pixels=77 color=1 tolerance=35
+TARGET found=1 x=53 y=24 h=45 w=40 pixels=77 color=1 tolerance=35
+TARGET found=1 x=52 y=28 h=46 w=40 pixels=90 color=1 tolerance=35
+TARGET found=1 x=52 y=28 h=46 w=42 pixels=88 color=1 tolerance=35
+TARGET found=1 x=61 y=28 h=46 w=31 pixels=62 color=1 tolerance=35
+TARGET found=1 x=81 y=42 h=46 w=17 pixels=27 color=1 tolerance=35
+TARGET found=1 x=81 y=42 h=46 w=17 pixels=27 color=1 tolerance=35
+t=1841921 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=30 found=1 sent=419
+TARGET found=1 x=85 y=46 h=47 w=15 pixels=24 color=1 tolerance=35
+TARGET found=1 x=85 y=46 h=47 w=15 pixels=24 color=1 tolerance=35
+TARGET found=1 x=78 y=42 h=51 w=31 pixels=53 color=1 tolerance=35
+TARGET found=1 x=73 y=42 h=46 w=41 pixels=87 color=1 tolerance=35
+TARGET found=1 x=71 y=41 h=46 w=37 pixels=77 color=1 tolerance=35
+TARGET found=1 x=62 y=42 h=46 w=41 pixels=90 color=1 tolerance=35
+t=1842171 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=116 found=1 sent=419
+TARGET found=1 x=61 y=39 h=42 w=46 pixels=82 color=1 tolerance=35
+TARGET found=1 x=61 y=40 h=44 w=46 pixels=88 color=1 tolerance=35
+TARGET found=1 x=60 y=40 h=45 w=46 pixels=87 color=1 tolerance=35
+TARGET found=1 x=62 y=39 h=45 w=46 pixels=84 color=1 tolerance=35
+TARGET found=1 x=60 y=37 h=45 w=45 pixels=91 color=1 tolerance=35
+t=1842437 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=112 found=1 sent=419
+TARGET found=1 x=59 y=37 h=44 w=46 pixels=80 color=1 tolerance=35
+TARGET found=1 x=56 y=38 h=45 w=40 pixels=86 color=1 tolerance=35
+TARGET found=1 x=49 y=48 h=41 w=33 pixels=68 color=1 tolerance=35
+TARGET found=1 x=44 y=52 h=41 w=39 pixels=80 color=1 tolerance=35
+t=1842765 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=105 found=1 sent=419
+TARGET found=1 x=43 y=54 h=43 w=44 pixels=77 color=1 tolerance=35
+TARGET found=1 x=41 y=53 h=38 w=38 pixels=73 color=1 tolerance=35
+TARGET found=1 x=40 y=55 h=41 w=39 pixels=89 color=1 tolerance=35
+TARGET found=1 x=38 y=56 h=45 w=42 pixels=90 color=1 tolerance=35
+TARGET found=1 x=40 y=53 h=39 w=43 pixels=70 color=1 tolerance=35
+t=1843078 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=85 found=1 sent=419
+TARGET found=1 x=40 y=55 h=41 w=42 pixels=80 color=1 tolerance=35
+INPUT event=down button=2
+TARGET found=1 x=41 y=55 h=43 w=43 pixels=81 color=1 tolerance=35
+TARGET found=1 x=42 y=53 h=41 w=37 pixels=70 color=1 tolerance=35
+HIT x=42 y=53 h=41 m=89 sent=420
+t=1843375 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=89 found=1 sent=420
+TARGET found=1 x=41 y=55 h=42 w=43 pixels=75 color=1 tolerance=35
+HIT x=41 y=55 h=42 m=90 sent=421
+TARGET found=1 x=42 y=54 h=41 w=42 pixels=82 color=1 tolerance=35
+HIT x=42 y=54 h=41 m=100 sent=422
+TARGET found=1 x=65 y=71 h=29 w=34 pixels=59 color=1 tolerance=35
+TARGET found=1 x=64 y=72 h=33 w=39 pixels=64 color=1 tolerance=35
+HIT x=64 y=72 h=33 m=64 sent=424
+t=1843734 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=64 found=1 sent=424
+TARGET found=1 x=17 y=35 h=46 w=21 pixels=40 color=1 tolerance=35
+HIT x=17 y=35 h=46 m=40 sent=425
+TARGET found=1 x=67 y=77 h=27 w=26 pixels=40 color=1 tolerance=35
+HIT x=67 y=77 h=27 m=40 sent=426
+TARGET found=1 x=36 y=51 h=52 w=27 pixels=55 color=1 tolerance=35
+HIT x=36 y=51 h=52 m=95 sent=427
+t=1844046 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=95 found=1 sent=427
+TARGET found=1 x=53 y=63 h=39 w=33 pixels=48 color=1 tolerance=35
+HIT x=53 y=63 h=39 m=77 sent=428
+TARGET found=1 x=56 y=64 h=41 w=42 pixels=73 color=1 tolerance=35
+HIT x=56 y=64 h=41 m=83 sent=429
+t=1844406 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=83 found=1 sent=429
+TARGET found=1 x=45 y=60 h=50 w=37 pixels=91 color=1 tolerance=35
+HIT x=45 y=60 h=50 m=92 sent=430
+TARGET found=1 x=38 y=59 h=43 w=37 pixels=100 color=1 tolerance=35
+HIT x=38 y=59 h=43 m=104 sent=431
+TARGET found=1 x=54 y=64 h=45 w=33 pixels=56 color=1 tolerance=35
+HIT x=54 y=64 h=45 m=80 sent=432
+TARGET found=1 x=58 y=62 h=44 w=42 pixels=79 color=1 tolerance=35
+HIT x=58 y=62 h=44 m=82 sent=433
+t=1844703 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=82 found=1 sent=433
+INPUT event=up button=2
+TARGET found=1 x=29 y=54 h=48 w=30 pixels=69 color=1 tolerance=35
+HIT x=29 y=54 h=48 m=86 sent=434
+TARGET found=1 x=32 y=55 h=42 w=38 pixels=71 color=1 tolerance=35
+TARGET found=1 x=61 y=68 h=38 w=34 pixels=56 color=1 tolerance=35
+TARGET found=1 x=65 y=67 h=36 w=40 pixels=67 color=1 tolerance=35
+TARGET found=1 x=65 y=68 h=38 w=40 pixels=68 color=1 tolerance=35
+t=1845000 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=68 found=1 sent=434
+TARGET found=1 x=65 y=67 h=38 w=39 pixels=80 color=1 tolerance=35
+TARGET found=1 x=68 y=66 h=35 w=34 pixels=69 color=1 tolerance=35
+TARGET found=1 x=67 y=64 h=41 w=40 pixels=71 color=1 tolerance=35
+TARGET found=1 x=68 y=63 h=38 w=39 pixels=69 color=1 tolerance=35
+t=1845265 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=73 found=1 sent=434
+TARGET found=1 x=67 y=65 h=41 w=39 pixels=77 color=1 tolerance=35
+TARGET found=1 x=67 y=64 h=42 w=40 pixels=72 color=1 tolerance=35
+TARGET found=1 x=68 y=63 h=42 w=39 pixels=83 color=1 tolerance=35
+TARGET found=1 x=64 y=57 h=52 w=39 pixels=89 color=1 tolerance=35
+TARGET found=1 x=63 y=50 h=53 w=37 pixels=89 color=1 tolerance=35
+t=1845562 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=102 found=1 sent=434
+TARGET found=1 x=51 y=42 h=43 w=37 pixels=49 color=1 tolerance=35
+TARGET found=1 x=50 y=35 h=40 w=42 pixels=54 color=1 tolerance=35
+INPUT event=down button=2
+TARGET found=1 x=51 y=30 h=44 w=43 pixels=63 color=1 tolerance=35
+t=1845953 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=86 found=1 sent=434
+TARGET found=1 x=51 y=40 h=33 w=43 pixels=33 color=1 tolerance=35
+HIT x=51 y=40 h=33 m=84 sent=435
+TARGET found=1 x=50 y=37 h=50 w=43 pixels=103 color=1 tolerance=35
+HIT x=50 y=37 h=50 m=116 sent=436
+TARGET found=1 x=50 y=37 h=50 w=43 pixels=100 color=1 tolerance=35
+HIT x=50 y=37 h=50 m=113 sent=437
+t=1846281 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=437
+t=1846578 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=437
+t=1846843 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=437
+TARGET found=1 x=50 y=78 h=27 w=35 pixels=59 color=1 tolerance=35
+HIT x=50 y=78 h=27 m=60 sent=438
+t=1847234 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=60 found=1 sent=438
+TARGET found=1 x=52 y=75 h=28 w=34 pixels=65 color=1 tolerance=35
+HIT x=52 y=75 h=28 m=65 sent=439
+TARGET found=1 x=48 y=55 h=29 w=40 pixels=41 color=1 tolerance=35
+HIT x=48 y=55 h=29 m=108 sent=440
+TARGET found=1 x=39 y=20 h=27 w=36 pixels=35 color=1 tolerance=35
+HIT x=39 y=20 h=27 m=37 sent=441
+t=1847484 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=37 found=1 sent=441
+TARGET found=1 x=41 y=15 h=25 w=37 pixels=32 color=1 tolerance=35
+t=1847796 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=442
+t=1848093 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=442
+INPUT event=up button=2
+TARGET found=1 x=66 y=78 h=23 w=23 pixels=45 color=1 tolerance=35
+TARGET found=1 x=67 y=64 h=44 w=38 pixels=89 color=1 tolerance=35
+TARGET found=1 x=65 y=64 h=34 w=38 pixels=78 color=1 tolerance=35
+t=1848453 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=88 found=1 sent=442
+TARGET found=1 x=62 y=65 h=42 w=38 pixels=101 color=1 tolerance=35
+TARGET found=1 x=59 y=61 h=44 w=38 pixels=102 color=1 tolerance=35
+TARGET found=1 x=57 y=56 h=50 w=38 pixels=90 color=1 tolerance=35
+t=1848734 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=93 found=1 sent=442
+INPUT event=down button=2
+TARGET found=1 x=56 y=56 h=47 w=34 pixels=89 color=1 tolerance=35
+TARGET found=1 x=55 y=55 h=41 w=38 pixels=86 color=1 tolerance=35
+HIT x=55 y=55 h=41 m=96 sent=443
+TARGET found=1 x=51 y=58 h=41 w=37 pixels=95 color=1 tolerance=35
+HIT x=51 y=58 h=41 m=102 sent=444
+t=1849359 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=102 found=1 sent=444
+TARGET found=1 x=43 y=62 h=40 w=37 pixels=103 color=1 tolerance=35
+HIT x=43 y=62 h=40 m=115 sent=445
+TARGET found=1 x=54 y=58 h=47 w=38 pixels=93 color=1 tolerance=35
+HIT x=54 y=58 h=47 m=97 sent=446
+t=1849703 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=97 found=1 sent=446
+TARGET found=1 x=54 y=57 h=40 w=38 pixels=91 color=1 tolerance=35
+HIT x=54 y=57 h=40 m=99 sent=447
+TARGET found=1 x=41 y=66 h=36 w=32 pixels=87 color=1 tolerance=35
+HIT x=41 y=66 h=36 m=96 sent=448
+TARGET found=1 x=32 y=68 h=39 w=32 pixels=90 color=1 tolerance=35
+HIT x=32 y=68 h=39 m=92 sent=449
+TARGET found=1 x=71 y=47 h=53 w=27 pixels=82 color=1 tolerance=35
+HIT x=71 y=47 h=53 m=120 sent=450
+TARGET found=1 x=29 y=73 h=34 w=27 pixels=65 color=1 tolerance=35
+HIT x=29 y=73 h=34 m=66 sent=451
+t=1849968 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=66 found=1 sent=451
+TARGET found=1 x=63 y=53 h=49 w=27 pixels=63 color=1 tolerance=35
+HIT x=63 y=53 h=49 m=100 sent=452
+TARGET found=1 x=67 y=49 h=50 w=37 pixels=100 color=1 tolerance=35
+HIT x=67 y=49 h=50 m=104 sent=453
+t=1850406 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=104 found=1 sent=453
+TARGET found=1 x=35 y=67 h=38 w=33 pixels=92 color=1 tolerance=35
+TARGET found=1 x=38 y=69 h=40 w=37 pixels=90 color=1 tolerance=35
+HIT x=38 y=69 h=40 m=90 sent=455
+TARGET found=1 x=41 y=67 h=42 w=37 pixels=97 color=1 tolerance=35
+HIT x=41 y=67 h=42 m=99 sent=456
+TARGET found=1 x=72 y=53 h=37 w=31 pixels=63 color=1 tolerance=35
+HIT x=72 y=53 h=37 m=115 sent=457
+TARGET found=1 x=72 y=45 h=45 w=32 pixels=110 color=1 tolerance=35
+HIT x=72 y=45 h=45 m=120 sent=458
+TARGET found=1 x=23 y=52 h=44 w=28 pixels=96 color=1 tolerance=35
+HIT x=23 y=52 h=44 m=111 sent=459
+t=1850687 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=111 found=1 sent=459
+t=1851125 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+INPUT event=up button=2
+t=1851421 en=1 pz=0 vk=6 held=1 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1851687 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1852078 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1852328 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1852578 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1852843 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1853093 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1853343 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1853593 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1853843 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1854125 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1854375 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1854656 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1855093 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1855343 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1855593 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1855921 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1856171 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1856437 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1856890 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1857140 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1857390 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1857750 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1858015 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1858421 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1858687 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1859156 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1859421 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1859671 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1859921 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1860187 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1860437 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1860687 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1860937 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1861187 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1861437 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1861687 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1861937 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1862250 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1862500 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1862750 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1863000 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1863265 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1863656 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1864031 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1864281 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1865062 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1865390 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1865687 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1866296 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1866593 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1867109 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1867546 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1867796 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1868046 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1868375 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1868625 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1868875 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1869125 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1869765 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1870156 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1870671 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1870953 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1871375 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1871718 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1871968 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1872218 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=2 found=0 sent=459
+t=1872500 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=2 found=0 sent=459
+t=1872750 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=2 found=0 sent=459
+t=1873078 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=2 found=0 sent=459
+t=1873328 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=2 found=0 sent=459
+t=1873593 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=2 found=0 sent=459
+t=1873843 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=2 found=0 sent=459
+t=1874093 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=2 found=0 sent=459
+t=1874343 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=2 found=0 sent=459
+t=1874593 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=2 found=0 sent=459
+t=1874843 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1875093 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1875343 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1875687 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1875953 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1876203 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1876500 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1876812 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1877062 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1877312 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1877562 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1877812 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1878062 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1878312 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1878562 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1878812 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1879062 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1879312 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1879640 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1879890 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1880140 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1880437 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1880687 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1880937 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1881218 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1881468 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1881718 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1882031 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1882296 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1882546 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1882796 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1883093 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1883343 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1883593 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1883890 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1884140 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1884390 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1884687 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1884937 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1885187 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1885500 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1885765 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1886140 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1886390 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1886812 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1887093 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1887343 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1887593 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1887843 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1888109 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1888375 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1888625 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1888875 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1889187 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1889437 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1889687 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1890015 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1890328 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1890578 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1890828 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1891078 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1891328 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1891578 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1891828 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1892156 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1892406 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1892671 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1892921 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1893187 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1893437 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1893687 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1894062 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1894312 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1894562 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1894812 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1895062 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1895312 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1895578 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1895828 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1896078 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
+t=1896328 en=1 pz=0 vk=6 held=0 tog=0 fov=96 color=1 tol=35 bo=30 m=0 found=0 sent=459
