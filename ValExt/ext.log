@@ -1,0 +1,644 @@
+BOOT
+BACKEND interception_started dev=0
+BACKEND init mode=1 active=interception
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+BOOT attach_fail
+HOOK created=1 error=0
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+OVERLAY ready
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
+PROC direct_open_stripped
+PROC all_open_methods_failed pid=15300
+ATTACH fail
