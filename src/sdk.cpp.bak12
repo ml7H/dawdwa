@@ -1,0 +1,910 @@
+#include "sdk.h"
+uintptr_t scan_world(c_memory& m);
+#include "offsets.h"
+#include "log.h"
+#include <algorithm>
+#include <cctype>
+#include <cstring>
+#include <string>
+#include <vector>
+
+static const char* kAlias[BONE_COUNT][6] = {
+    { "head", "bip001 head", "j_head", "head_jnt", nullptr, nullptr },
+    { "neck", "bip001 neck", "j_neck", "neck_jnt", nullptr, nullptr },
+    { "chest", "spine2", "spine_02", "upperchest", "bip001 spine2", nullptr },
+    { "pelvis", "hips", "pelvis", "bip001 pelvis", "j_hips", nullptr },
+    { "lefthand", "left hand", "l hand", "hand_l", "bip001 l hand", nullptr },
+    { "righthand", "right hand", "r hand", "hand_r", "bip001 r hand", nullptr },
+    { "leftfoot", "left foot", "l foot", "foot_l", "bip001 l foot", nullptr },
+    { "rightfoot", "right foot", "r foot", "foot_r", "bip001 r foot", nullptr },
+};
+
+std::string c_game::bone_name(c_memory& m, uintptr_t bone) {
+    uintptr_t sym = m.read<uintptr_t>(bone + off::BoneNameSymbol);
+    if (!m.valid_ptr(sym)) return {};
+    uint32_t len = m.read<uint32_t>(sym + off::SymbolLength);
+    if (!len || len > 48) return {};
+    uintptr_t txt = m.read<uintptr_t>(sym + off::SymbolText);
+    if (!m.valid_ptr(txt)) return {};
+    char buf[64]{};
+    if (!m.read_buf(txt, buf, len)) return {};
+    for (int i = 0; i < (int)len; ++i) buf[i] = (char)tolower((unsigned char)buf[i]);
+    return std::string(buf);
+}
+
+struct s_find { DWORD pid; HWND titled; HWND any; };
+
+static BOOL CALLBACK enum_win(HWND h, LPARAM lp) {
+    s_find* f = reinterpret_cast<s_find*>(lp);
+    DWORD p = 0;
+    GetWindowThreadProcessId(h, &p);
+    if (p != f->pid) return TRUE;
+    if (!IsWindowVisible(h)) return TRUE;
+    if (!f->any) f->any = h;
+    if (!f->titled && GetWindowTextLengthW(h) > 0) f->titled = h;
+    return TRUE;
+}
+
+bool c_game::attach(const wchar_t* exe, const char* title) {
+    static c_memory m;
+    if (!m.attach(exe)) return false;
+    mem = &m;
+
+    s_find f{ m.pid, nullptr, nullptr };
+    EnumWindows(enum_win, reinterpret_cast<LPARAM>(&f));
+    hwnd = f.titled ? f.titled : f.any;
+    if (!hwnd) hwnd = FindWindowA(nullptr, title);
+    logline("janela jogo=0x%p titled=0x%p", (void*)hwnd, (void*)f.titled);
+    return hwnd != nullptr;
+}
+
+uintptr_t c_game::find_world_old() const {
+    static DWORD last = 0;
+    bool d = (GetTickCount() - last) > 1000;
+    if (d) last = GetTickCount();
+{ uintptr_t sw = ::scan_world(*mem); if (sw) { if (d) logline("find_world: scan 0x%p", (void*)sw); return sw; } }
+
+    uintptr_t runtime = mem->base + off::RuntimeRva;
+{ static DWORD tdump = 0; if (GetTickCount() - tdump > 2000) { tdump = GetTickCount(); unsigned char rawb[0x40]{}; mem->read_buf(runtime, rawb, sizeof(rawb)); char hx[0x200]{}; int o = 0; for (int k = 0; k < 0x40; ++k) o += sprintf_s(hx + o, 4, "%02X", rawb[k]); logline("runtime dump @0x%p: %s", (void*)runtime, hx); } }
+    uintptr_t holder = mem->read<uintptr_t>(runtime + off::RuntimeGil);
+    uintptr_t native = holder ? mem->read<uintptr_t>(holder + off::HolderNative) : 0;
+    uintptr_t wrap = native ? mem->read<uintptr_t>(native + off::WrapperHolder) : 0;
+    uintptr_t store = wrap ? mem->read<uintptr_t>(wrap + off::StateStore) : 0;
+    uintptr_t record = store ? mem->read<uintptr_t>(store + off::StoreRecord) : 0;
+    uintptr_t cont = record ? mem->read<uintptr_t>(record + off::RecordContainer) : 0;
+    uintptr_t values = cont ? mem->read<uintptr_t>(cont + off::ContainerValues) : 0;
+
+    if (!mem->valid_ptr(values)) {
+        if (d) logline("find_world: runtime=0x%p holder=0x%p native=0x%p wrap=0x%p store=0x%p record=0x%p cont=0x%p values=0x%p",
+                       (void*)runtime, (void*)holder, (void*)native, (void*)wrap, (void*)store, (void*)record, (void*)cont, (void*)values);
+        return 0;
+    }
+
+    uintptr_t vt = mem->base + off::WorldVtableRva;
+    for (int i = 0; i < 8192; ++i) {
+        uintptr_t entry = values + (uintptr_t)i * off::ValueStride;
+        uintptr_t obj = mem->read<uintptr_t>(entry);
+        if (!mem->valid_ptr(obj)) continue;
+        if (mem->read<uintptr_t>(obj) == vt) { if (d) logline("find_world: vtable ok i=%d obj=0x%p", i, (void*)obj); return obj; }
+    }
+    if (d) logline("find_world: vtable nao achada values=0x%p vt=0x%p", (void*)values, (void*)vt);
+    return 0;
+}
+
+uintptr_t c_game::find_camera_old(const std::vector<uintptr_t>& list) const {
+    for (uintptr_t actor : list) {
+        uintptr_t comps = mem->read<uintptr_t>(actor + off::EntityComponents);
+        if (!mem->valid_ptr(comps)) continue;
+        for (int i = 0; i < 64; ++i) {
+            uintptr_t c = mem->read<uintptr_t>(comps + i * 8);
+            if (!mem->valid_ptr(c)) break;
+            float f = mem->read<float>(c + off::CameraFov);
+            float w = mem->read<float>(c + off::CameraDimensions);
+            float h = mem->read<float>(c + off::CameraDimensions + 4);
+            if (f > 1.f && f < 179.f && w > 16.f && w < 20000.f && h > 16.f && h < 20000.f)
+                return c;
+        }
+    }
+    return 0;
+}
+
+bool c_game::read_pose(uintptr_t actor, s_actor& out) const {
+    uintptr_t tr = mem->read<uintptr_t>(actor + off::EntityTransform);
+    if (!mem->valid_ptr(tr)) return false;
+    uintptr_t cache = mem->read<uintptr_t>(tr + off::PoseCache);
+    if (!mem->valid_ptr(cache)) return false;
+    uintptr_t arr = mem->read<uintptr_t>(cache + off::PoseVector);
+    if (!mem->valid_ptr(arr)) return false;
+
+    out.bones.clear();
+    std::vector<std::string> names;
+
+    for (int i = 0; i < 128; ++i) {
+        uintptr_t b = arr + (uintptr_t)i * off::BoneStride;
+        vec3 p = mem->read<vec3>(b + off::BonePosition);
+        if (!finite3(p) || (p.x == 0.f && p.y == 0.f && p.z == 0.f)) break;
+        int parent = mem->read<int>(b + off::BoneParent);
+        s_bone bone;
+        bone.pos = p;
+        bone.parent = (parent >= 0 && parent < 128) ? parent : -1;
+        bone.valid = true;
+        out.bones.push_back(bone);
+        names.push_back(bone_name(*mem, b));
+    }
+
+    const int n = (int)out.bones.size();
+    if (n < 8) return false;
+
+    for (int id = 0; id < BONE_COUNT; ++id) {
+        for (int k = 0; k < 6 && out.idx[id] < 0; ++k) {
+            const char* a = kAlias[id][k];
+            if (!a) break;
+            for (int i = 0; i < n; ++i) {
+                if (names[i].empty()) continue;
+                if (names[i].find(a) != std::string::npos) { out.idx[id] = i; break; }
+            }
+        }
+    }
+
+    if (out.idx[BONE_HEAD] < 0) {
+        int hi = 0; float hy = -1e30f;
+        for (int i = 0; i < n; ++i) if (out.bones[i].pos.y > hy) { hy = out.bones[i].pos.y; hi = i; }
+        out.idx[BONE_HEAD] = hi;
+    }
+    if (out.idx[BONE_LFOOT] < 0 || out.idx[BONE_RFOOT] < 0) {
+        int lo = 0; float ly = 1e30f;
+        for (int i = 0; i < n; ++i) if (out.bones[i].pos.y < ly) { ly = out.bones[i].pos.y; lo = i; }
+        if (out.idx[BONE_LFOOT] < 0) out.idx[BONE_LFOOT] = lo;
+        if (out.idx[BONE_RFOOT] < 0) out.idx[BONE_RFOOT] = lo;
+    }
+    return true;
+}
+
+bool c_game::update_old() {
+    static const std::vector<uintptr_t> kEmpty;
+    find_camera(kEmpty);
+    if (!mem || !mem->proc) return false;
+
+    static uintptr_t cam = 0;
+    static int miss = 0;
+
+    auto q = [&](uintptr_t a) -> uintptr_t { uintptr_t v = 0; ReadProcessMemory(mem->proc, (LPCVOID)a, &v, 8, nullptr); return v; };
+    auto i32 = [&](uintptr_t a) -> std::int32_t { std::int32_t v = 0; ReadProcessMemory(mem->proc, (LPCVOID)a, &v, 4, nullptr); return v; };
+    auto f32 = [&](uintptr_t a) -> float { float v = 0.f; ReadProcessMemory(mem->proc, (LPCVOID)a, &v, 4, nullptr); return v; };
+
+    size_t img = 0;
+    {
+        unsigned char hdr[0x400] = { 0 };
+        if (ReadProcessMemory(mem->proc, (LPCVOID)mem->base, hdr, sizeof(hdr), nullptr) && hdr[0] == 'M' && hdr[1] == 'Z') {
+            std::uint32_t lf = *(std::uint32_t*)(hdr + 0x3C);
+            if (lf + 0x60 < sizeof(hdr)) img = *(std::uint32_t*)(hdr + lf + 0x50);
+        }
+    }
+    if (!img) return false;
+
+    if (!cam || miss > 2) {
+        static unsigned char b2[4u << 20];
+        const int P_CE[] = { 0x48,0x83,0x79,0x68,0x00,0x74,-1,0x48,0x8B,0x05,-1,-1,-1,-1,0x48,0x8B,0x48,0x58 };
+        uintptr_t sg = 0;
+        {
+            const size_t CH = (4u << 20) - 64;
+            for (size_t off = 0; off + 18 < img && !sg; off += CH) {
+                size_t rd = CH + 18;
+                if (off + rd > img) rd = img - off;
+                if (!ReadProcessMemory(mem->proc, (LPCVOID)(mem->base + off), b2, rd, nullptr)) continue;
+                for (size_t k = 0; k + 18 <= rd; ++k) {
+                    bool ok = true;
+                    for (int m = 0; m < 18; ++m) if (P_CE[m] >= 0 && b2[k + m] != (unsigned char)P_CE[m]) { ok = false; break; }
+                    if (ok) { sg = mem->base + off + k; break; }
+                }
+            }
+        }
+        if (!sg) { ++miss; return false; }
+        uintptr_t ce = q(sg + 14 + (std::intptr_t)i32(sg + 10));
+        uintptr_t ig = ce ? q(ce + 0x58) : 0;
+        uintptr_t cp = ig ? q(ig + 0x58) : 0;
+        cam = cp ? q(cp + 0xD88) : 0;
+        if (!cam) { ++miss; return false; }
+        miss = 0;
+    }
+
+    cam_pos.x = f32(cam + 0x7C);
+    cam_pos.y = f32(cam + 0x80);
+    cam_pos.z = f32(cam + 0x84);
+    cam_fwd.x = f32(cam + 0x70);
+    cam_fwd.y = f32(cam + 0x74);
+    cam_fwd.z = f32(cam + 0x78);
+    if (!finite3(cam_pos) || !finite3(cam_fwd)) { ++miss; return false; }
+    cam_fwd = norm3(cam_fwd);
+    if (len3(cam_fwd) < 0.3f) { ++miss; return false; }
+
+    fov = f32(cam + 0x1DC);
+    if (fov < 30.f || fov > 140.f) fov = 100.f;
+
+    vec3 rt = norm3({ -cam_fwd.z, 0.f, cam_fwd.x });
+    if (len3(rt) < 0.001f) rt = { 1.f, 0.f, 0.f };
+    vec3 up = { rt.y * cam_fwd.z - rt.z * cam_fwd.y, rt.z * cam_fwd.x - rt.x * cam_fwd.z, rt.x * cam_fwd.y - rt.y * cam_fwd.x };
+
+    float asp = (height > 0 && width > 0) ? (float)width / (float)height : 1.7778f;
+    float th = tanf(fov * 3.14159265f / 360.f);
+    if (th < 0.01f) th = 0.01f;
+    float kx = 1.f / th;
+    float ky = kx * asp;
+
+    float vm[16] = {
+        rt.x * kx, rt.y * kx, rt.z * kx, -(rt.x * cam_pos.x + rt.y * cam_pos.y + rt.z * cam_pos.z) * kx,
+        up.x * ky, up.y * ky, up.z * ky, -(up.x * cam_pos.x + up.y * cam_pos.y + up.z * cam_pos.z) * ky,
+        0.f, 0.f, 0.f, 1.f,
+        cam_fwd.x, cam_fwd.y, cam_fwd.z, -(cam_fwd.x * cam_pos.x + cam_fwd.y * cam_pos.y + cam_fwd.z * cam_pos.z)
+    };
+    memcpy(&view, vm, sizeof(vm));
+
+    actors.clear();
+    const std::uintptr_t LISTAS[2] = { (std::uintptr_t)0x15B597FAD58, (std::uintptr_t)0x15B597FF6D8 };
+    const int NMAX[2] = { 200, 200 };
+    std::uintptr_t vta = mem->base + 0x5795050;
+    uintptr_t seen[512];
+    int nseen = 0;
+    int perto = 0;
+    local = 0;
+
+    for (int L = 0; L < 2; ++L) {
+        for (int i = 0; i < NMAX[L]; ++i) {
+            uintptr_t e = q(LISTAS[L] + (std::intptr_t)i * 0x30);
+            if (e < 0x10000) continue;
+            if (q(e) != vta) continue;
+            bool dup = false;
+            for (int k = 0; k < nseen; ++k) if (seen[k] == e) { dup = true; break; }
+            if (dup) continue;
+            if (nseen < 512) seen[nseen++] = e;
+            uintptr_t n1 = q(e + 0x18);
+            if (n1 < 0x10000) continue;
+            vec3 p;
+            p.x = f32(n1 + 0x7C); p.y = f32(n1 + 0x80); p.z = f32(n1 + 0x84);
+            if (!finite3(p)) continue;
+            if (p.x == 0.f && p.z == 0.f) continue;
+            float d = len3(sub3(p, cam_pos));
+            if (d < 0.6f) { if (!local) local = e; continue; }
+            if (d > 400.f) continue;
+            if (d < 60.f) ++perto;
+
+            s_actor a;
+            a.addr = e;
+            a.world = p;
+            a.dist = d;
+            a.visible = true;
+            a.bones.resize(BONE_COUNT);
+            for (int k = 0; k < BONE_COUNT; ++k) {
+                a.bones[k].pos = { p.x, p.y + 1.8f * (float)k / (float)(BONE_COUNT > 1 ? BONE_COUNT - 1 : 1), p.z };
+                a.bones[k].parent = (k > 0) ? k - 1 : -1;
+                a.bones[k].valid = true;
+                a.idx[k] = k;
+            }
+            actors.push_back(a);
+        }
+    }
+
+    static ULONGLONG ult = 0;
+    ULONGLONG ag = GetTickCount64();
+    if (ag - ult > 900) { ult = ag; logline("update: unicos=%d perto=%d esp=%d", nseen, perto, (int)actors.size()); }
+    return true;
+}
+
+void c_game::probe(uintptr_t) const
+{
+    logline("=== probe v12 ===");
+    const uintptr_t base = mem.module_base();
+
+    auto RQ = [&](uintptr_t a) -> uintptr_t { uintptr_t v = 0; if (a) mem.read_buf(a, &v, sizeof(v)); return v; };
+    auto RF = [&](uintptr_t a, float* out, size_t n) -> bool { return mem.read_buf(a, out, n * 4); };
+
+    uintptr_t eng = RQ(base + 0x65F7AD0);
+    uintptr_t gp  = RQ(eng + 0x58);
+    uintptr_t cp  = RQ(gp + 0x58);
+    uintptr_t cam = RQ(cp + 0xD88);
+    logline("eng=%p gp=%p cp=%p cam=%p", (void*)eng, (void*)gp, (void*)cp, (void*)cam);
+    if (!mem.valid_ptr(cam)) { logline("cam invalida"); return; }
+
+    float pos[3] = {}; RF(cam + 0x7C, pos, 3);
+    float fov = 0.f;   RF(cam + 0x1DC, &fov, 1);
+    float fwd[3] = {}; RF(cam + 0x70, fwd, 3);
+    float fn = sqrtf(fwd[0]*fwd[0] + fwd[1]*fwd[1] + fwd[2]*fwd[2]);
+    if (fn > 0.0001f) { fwd[0] /= fn; fwd[1] /= fn; fwd[2] /= fn; }
+    logline("pos %.3f %.3f %.3f fov %.2f", pos[0], pos[1], pos[2], fov);
+    logline("fwd %.4f %.4f %.4f |f|=%.4f", fwd[0], fwd[1], fwd[2], fn);
+
+    float px = pos[0] + fwd[0] * 5.f;
+    float py = pos[1] + fwd[1] * 5.f;
+    float pz = pos[2] + fwd[2] * 5.f;
+    logline("alvo teste %.2f %.2f %.2f", px, py, pz);
+
+    auto proj = [&](const float* m, bool rows, const char* tag)
+    {
+        float d[3] = { px - m[9], py - m[10], pz - m[11] };
+        float r0[3], r1[3], r2[3];
+        if (rows) {
+            r0[0]=m[0]; r0[1]=m[1]; r0[2]=m[2];
+            r1[0]=m[3]; r1[1]=m[4]; r1[2]=m[5];
+            r2[0]=m[6]; r2[1]=m[7]; r2[2]=m[8];
+        } else {
+            r0[0]=m[0]; r0[1]=m[3]; r0[2]=m[6];
+            r1[0]=m[1]; r1[1]=m[4]; r1[2]=m[7];
+            r2[0]=m[2]; r2[1]=m[5]; r2[2]=m[8];
+        }
+        float xc = d[0]*r0[0] + d[1]*r0[1] + d[2]*r0[2];
+        float yc = d[0]*r1[0] + d[1]*r1[1] + d[2]*r1[2];
+        float zc = d[0]*r2[0] + d[1]*r2[1] + d[2]*r2[2];
+        float tg = tanf(fov * 0.5f * 3.14159265f / 180.f);
+        float cx = 960.f, cy = 540.f;
+        float sx = cx + xc * (cx / (zc * tg));
+        float sy = cy - yc * (cy / (zc * tg));
+        logline("  %s %s cam=(%.2f %.2f %.2f) scr=(%.0f %.0f)", tag, rows ? "ROWS" : "COLS", xc, yc, zc, sx, sy);
+    };
+
+    auto dumpmat = [&](uintptr_t at, const char* tag)
+    {
+        float m[12] = {};
+        if (!RF(at, m, 12)) { logline("%s read fail", tag); return; }
+        float n0 = sqrtf(m[0]*m[0]+m[1]*m[1]+m[2]*m[2]);
+        float n1 = sqrtf(m[3]*m[3]+m[4]*m[4]+m[5]*m[5]);
+        float n2 = sqrtf(m[6]*m[6]+m[7]*m[7]+m[8]*m[8]);
+        float d01 = m[0]*m[3]+m[1]*m[4]+m[2]*m[5];
+        logline("%s n=%.3f/%.3f/%.3f dot01=%.3f t=%.2f %.2f %.2f", tag, n0, n1, n2, d01, m[9], m[10], m[11]);
+        logline("  %s A %.4f %.4f %.4f", tag, m[0], m[1], m[2]);
+        logline("  %s B %.4f %.4f %.4f", tag, m[3], m[4], m[5]);
+        logline("  %s C %.4f %.4f %.4f", tag, m[6], m[7], m[8]);
+        if (n0 > 0.9f && n0 < 1.1f && n1 > 0.9f && n1 < 1.1f && fabsf(d01) < 0.2f) {
+            proj(m, true, tag);
+            proj(m, false, tag);
+        }
+    };
+
+    uintptr_t pc = RQ(cam + 0x40);
+    logline("PerspectiveCamera=%p valid=%d", (void*)pc, (int)mem.valid_ptr(pc));
+    if (mem.valid_ptr(pc)) { dumpmat(pc + 0x570, "PC+570"); dumpmat(pc + 0xA0, "PC+0A0"); }
+    dumpmat(cam + 0x570, "CAM+570");
+    dumpmat(cam + 0xA0,  "CAM+0A0");
+
+    uintptr_t lst = RQ(base + 0x6E4D0D8);
+    logline("EL lst=%p valid=%d", (void*)lst, (int)mem.valid_ptr(lst));
+    if (mem.valid_ptr(lst)) {
+        uintptr_t head = RQ(lst + 0x8);
+        logline("EL head=%p valid=%d", (void*)head, (int)mem.valid_ptr(head));
+        uintptr_t node = mem.valid_ptr(head) ? RQ(head) : 0;
+        int n = 0;
+        while (mem.valid_ptr(node) && node != head && n < 12) {
+            uintptr_t actor = RQ(node + 0x18);
+            uintptr_t props = RQ(actor + 0x278);
+            uintptr_t comp  = RQ(props + 0x18);
+            uintptr_t ie    = RQ(comp + 0x40);
+            uint64_t mask = 0; if (mem.valid_ptr(ie)) mem.read_buf(ie + 0x2E0, &mask, 8);
+            uintptr_t tr = mem.valid_ptr(ie) ? RQ(ie + 0x58) : 0;
+            float ep[3] = {}; if (mem.valid_ptr(tr)) RF(tr + 0x7C, ep, 3);
+            float ang = -1.f;
+            if (mem.valid_ptr(tr)) {
+                float d[3] = { ep[0]-pos[0], ep[1]-pos[1], ep[2]-pos[2] };
+                float dn = sqrtf(d[0]*d[0]+d[1]*d[1]+d[2]*d[2]);
+                if (dn > 0.01f) {
+                    float dot = (d[0]*fwd[0]+d[1]*fwd[1]+d[2]*fwd[2]) / dn;
+                    ang = acosf(dot > 1.f ? 1.f : (dot < -1.f ? -1.f : dot)) * 57.2958f;
+                }
+            }
+            logline("EL%d node=%p ie=%p mask=%llx pos=%.1f %.1f %.1f ang=%.1f",
+                    n, (void*)node, (void*)ie, (unsigned long long)mask, ep[0], ep[1], ep[2], ang);
+            node = RQ(node);
+            n++;
+        }
+    }
+    logline("=== fim v12 ===");
+}
+
+bool c_game::w2s(const vec3& p, vec2& out) const {
+    float cx = view.m[0][0] * p.x + view.m[0][1] * p.y + view.m[0][2] * p.z + view.m[0][3];
+    float cy = view.m[1][0] * p.x + view.m[1][1] * p.y + view.m[1][2] * p.z + view.m[1][3];
+    float cw = view.m[3][0] * p.x + view.m[3][1] * p.y + view.m[3][2] * p.z + view.m[3][3];
+    if (cw < 0.05f) return false;
+    float nx = cx / cw, ny = cy / cw;
+    if (nx < -1.4f || nx > 1.4f || ny < -1.4f || ny > 1.4f) return false;
+    out.x = (nx * 0.5f + 0.5f) * (float)width;
+    out.y = (-ny * 0.5f + 0.5f) * (float)height;
+    return true;
+}
+
+float c_game::fov_between(const vec3& p) const {
+    vec3 d = norm3(sub3(p, cam_pos));
+    float dot = d.x * cam_fwd.x + d.y * cam_fwd.y + d.z * cam_fwd.z;
+    dot = std::clamp(dot, -1.f, 1.f);
+    return acosf(dot) * 57.29577951f;
+}
+
+vec3 c_game::bone_pos(const s_actor& a, int id) const {
+    if (id < 0 || id >= BONE_COUNT) return a.world;
+    int i = a.idx[id];
+    if (i < 0 || i >= (int)a.bones.size()) return a.world;
+    return a.bones[i].pos;
+}
+
+bool c_game::bone_screen(const s_actor& a, int id, vec2& out) const {
+    if (id < 0 || id >= BONE_COUNT) return false;
+    int i = a.idx[id];
+    if (i < 0 || i >= (int)a.bones.size()) return false;
+    return w2s(a.bones[i].pos, out);
+}
+
+static bool world_ok(c_memory& m, uintptr_t obj) {
+    if (!m.base || !m.mod_size || obj < m.base || obj >= m.base + m.mod_size) return false;
+    if (m.read<uintptr_t>(obj) != m.base + off::WorldVtableRva) return false;
+    if (m.read<uintptr_t>(obj + off::WorldLevelsHead) != obj + 0xA40) return false;
+    if (!m.valid_ptr(m.read<uintptr_t>(obj + 0x18))) return false;
+    if (!m.valid_ptr(m.read<uintptr_t>(obj + 0x58))) return false;
+    return true;
+}
+
+uintptr_t c_game::scan_world() const {
+    if (!mem || !mem->proc || !mem->base || !mem->mod_size) return 0;
+    static uintptr_t cached = 0;
+    static DWORD at = 0;
+    if (cached && world_ok(*mem, cached)) return cached;
+    if (GetTickCount() - at < 1500) return cached;
+    at = GetTickCount();
+
+    const uintptr_t lo = mem->base, hi = mem->base + mem->mod_size;
+    const uintptr_t vt = mem->base + off::WorldVtableRva;
+    std::vector<uint8_t> buf(1 << 20);
+    uintptr_t best = 0;
+    int bestscore = 0, hits = 0;
+    MEMORY_BASIC_INFORMATION mbi{};
+    uintptr_t addr = lo;
+    while (addr < hi) {
+        if (!VirtualQueryEx(mem->proc, (LPCVOID)addr, &mbi, sizeof(mbi))) break;
+        uintptr_t rb = (uintptr_t)mbi.BaseAddress;
+        uintptr_t re = rb + mbi.RegionSize;
+        if (re <= addr) break;
+        bool rw = mbi.State == MEM_COMMIT && !(mbi.Protect & PAGE_GUARD) &&
+            (mbi.Protect & (PAGE_READWRITE | PAGE_WRITECOPY | PAGE_EXECUTE_READWRITE)) != 0;
+        if (rw) {
+            uintptr_t s = addr, e = std::min(hi, re);
+            while (s < e) {
+                size_t want = (size_t)std::min<uintptr_t>(sizeof(buf), e - s);
+                SIZE_T got = 0;
+                if (ReadProcessMemory(mem->proc, (LPCVOID)s, buf.data(), want, &got) && got >= 8) {
+                    for (size_t o = 0; o + 8 <= got; o += 8) {
+                        uintptr_t v;
+                        memcpy(&v, buf.data() + o, 8);
+                        if (v != vt) continue;
+                        uintptr_t obj = s + o;
+                        ++hits;
+                        if (!world_ok(*mem, obj)) continue;
+                        int score = 3;
+                        uintptr_t level = obj + 0xA40;
+                        uintptr_t a40 = mem->read<uintptr_t>(level + 0x40);
+                        if (mem->valid_ptr(a40)) {
+                            ++score;
+                            uintptr_t area = a40 + 0xD8;
+                            uintptr_t cnt = mem->read<uintptr_t>(area + 0x08);
+                            if (cnt > 0 && cnt < 0x1000) ++score;
+                            uintptr_t arr = mem->read<uintptr_t>(area + 0x18);
+                            if (mem->valid_ptr(arr)) ++score;
+                        }
+                        if (score > bestscore) { bestscore = score; best = obj; }
+                    }
+                }
+                s += want;
+            }
+        }
+        addr = re;
+    }
+    if (best) {
+        logline("scan_world: obj=0x%p score=%d hits=%d", (void*)best, bestscore, hits);
+        cached = best;
+        return best;
+    }
+    logline("scan_world: nada hits=%d", hits);
+    cached = 0;
+    return 0;
+}
+uintptr_t c_game::find_world_chain() const { return 0; }
+
+uintptr_t c_game::find_world() const {
+    static uintptr_t cached = 0;
+    static uintptr_t cached_vt = 0;
+    static DWORD last_scan = 0;
+    static bool deep_done = false;
+
+    if (cached && mem && mem->valid_ptr(cached) && mem->read<uintptr_t>(cached) == cached_vt)
+        return cached;
+
+    logline("find_world_chain: stub ativo");
+uintptr_t c = find_world_chain();
+if (c) {
+    uintptr_t v = mem->read<uintptr_t>(c);
+    if (mem->valid_ptr(v)) {
+        cached = c;
+        cached_vt = v;
+        logline("world: vt=0x%p rva=0x%llX", (void*)v, (unsigned long long)(v - mem->base));
+        if (!deep_done) { deep_done = true; probe(c);
+deep2(c);
+deep_dump(c); }
+        return c;
+    }
+}
+
+if (GetTickCount() - last_scan > 2000) {
+    last_scan = GetTickCount();
+    uintptr_t s = scan_world();
+    if (s) {
+        uintptr_t v = mem->read<uintptr_t>(s);
+        if (mem->valid_ptr(v)) {
+            cached = s;
+            cached_vt = v;
+            logline("world: scan vt=0x%p rva=0x%llX", (void*)v, (unsigned long long)(v - mem->base));
+            if (!deep_done) { deep_done = true; probe(s);
+deep2(s);
+deep_dump(s); }
+            return s;
+        }
+    }
+}
+return 0;
+}
+
+void c_game::deep_dump(uintptr_t w) const {
+    probe(w);
+int n = 0;
+logline("deep: raiz 0x%p", (void*)w);
+for (int a = 0; a < 0x80; a += 8) {
+    uintptr_t p = mem->read<uintptr_t>(w + a);
+    if (!mem->valid_ptr(p)) continue;
+    logline("deep: w+%02X -> 0x%p", a, (void*)p);
+    for (int b = 0; b < 0x60; b += 8) {
+        uintptr_t q = mem->read<uintptr_t>(p + b);
+        if (!mem->valid_ptr(q)) continue;
+        logline("deep:    +%02X -> 0x%p", b, (void*)q);
+        if (++n > 400) return;
+    }
+}
+}
+
+
+void c_game::scan_mat(uintptr_t a, size_t size) const {
+if (!mem->valid_ptr(a) || !size) return;
+std::vector<uint8_t> b(size);
+if (!mem->read_buf(a, b.data(), size)) return;
+float* f = reinterpret_cast<float*>(b.data());
+size_t n = size / 4;
+auto z = [](float v) { return v > -0.001f && v < 0.001f; };
+auto u = [](float v) { return v > 0.99f && v < 1.01f; };
+for (size_t i = 0; i + 16 <= n; ++i) {
+    float* m = f + i;
+    bool col = z(m[12]) && z(m[13]) && z(m[14]) && u(m[15]);
+    bool lin = z(m[3]) && z(m[7]) && z(m[11]) && u(m[15]);
+    if (!col && !lin) continue;
+    logline("mat 0x%p +%X %s | %.3f %.3f %.3f %.3f / %.3f %.3f %.3f %.3f",
+        (void*)a, (unsigned)(i * 4), col ? "col" : "lin",
+        m[0], m[1], m[2], m[3], m[12], m[13], m[14], m[15]);
+}
+}
+
+void c_game::deep2(uintptr_t w) const {
+uintptr_t lvl = w + 0xA40;
+uintptr_t l40 = mem->read<uintptr_t>(lvl + 0x40);
+uintptr_t area = l40 + 0xD8;
+logline("deep2: lvl=0x%p area=0x%p", (void*)lvl, (void*)area);
+if (mem->valid_ptr(l40)) {
+    unsigned char buf[0x100];
+    const int arr[4] = { 0x18, 0x28, 0x60, 0x70 };
+    for (int k = 0; k < 4; ++k) {
+        uintptr_t p = mem->read<uintptr_t>(area + arr[k]);
+        if (!mem->valid_ptr(p)) continue;
+        if (!mem->read_buf(p, buf, sizeof(buf))) continue;
+        logline("deep2: array area+%02X -> 0x%p", arr[k], (void*)p);
+        for (int j = 0; j < 0x100; j += 0x10) {
+            uintptr_t* q = reinterpret_cast<uintptr_t*>(buf + j);
+            logline("deep2:   [%02X] %p %p", j, (void*)q[0], (void*)q[1]);
+        }
+    }
+}
+for (int k = 0; k < 2; ++k) {
+    uintptr_t o = mem->read<uintptr_t>(w + (k ? 0x58 : 0x18));
+    if (!mem->valid_ptr(o)) continue;
+    uintptr_t hp = mem->read<uintptr_t>(o + 0x20);
+    logline("deep2: obj w+%02X=0x%p heap=0x%p", k ? 0x58 : 0x18, (void*)o, (void*)hp);
+    if (mem->valid_ptr(hp)) scan_mat(hp, 0x600);
+}
+scan_mat(lvl, 0x1000);
+scan_mat(area, 0x800);
+}
+
+void c_game::scan_cam() const {
+    if (!mem || !mem->proc || !mem->base || !mem->mod_size) return;
+    const uintptr_t lo = mem->base, hi = mem->base + mem->mod_size;
+    const size_t dDims = off::CameraDimensions / 4;
+    const size_t dFov = off::CameraFov / 4;
+    const size_t dView = off::CameraView / 4;
+    std::vector<uint8_t> buf(1 << 20);
+    int achou = 0;
+    MEMORY_BASIC_INFORMATION mbi{};
+    uintptr_t addr = lo;
+    while (addr < hi && achou < 6) {
+        if (!VirtualQueryEx(mem->proc, (LPCVOID)addr, &mbi, sizeof(mbi))) break;
+        uintptr_t rb = (uintptr_t)mbi.BaseAddress, re = rb + mbi.RegionSize;
+        if (re <= addr) break;
+        bool rw = mbi.State == MEM_COMMIT && !(mbi.Protect & PAGE_GUARD) &&
+            (mbi.Protect & (PAGE_READWRITE | PAGE_WRITECOPY | PAGE_EXECUTE_READWRITE)) != 0;
+        if (rw) {
+            uintptr_t s = addr, e = std::min(hi, re);
+            while (s < e && achou < 6) {
+                size_t want = (size_t)std::min<uintptr_t>(sizeof(buf), e - s);
+                SIZE_T got = 0;
+                if (ReadProcessMemory(mem->proc, (LPCVOID)s, buf.data(), want, &got) && got > 0x600) {
+                    float* f = reinterpret_cast<float*>(buf.data());
+                    size_t n = got / 4;
+                    for (size_t i = dDims; i + dView + 0x10 < n && achou < 6; ++i) {
+                        float cw = f[i], ch = f[i + 1];
+                        if (!(cw > 16.f && cw < 20000.f && ch > 16.f && ch < 20000.f)) continue;
+                        float fov = f[i + dFov - dDims];
+                        if (!(fov > 1.f && fov < 179.f)) continue;
+                        uintptr_t cam = s + i * 4 - off::CameraDimensions;
+                        float m33 = mem->read<float>(cam + off::CameraView + 0x3C);
+                        if (!(m33 > 0.99f && m33 < 1.01f)) continue;
+                        logline("scan_cam: cam=0x%p dim=%.0fx%.0f fov=%.2f m33=%.4f", (void*)cam, cw, ch, fov, m33);
+                        ++achou;
+                    }
+                }
+                s += want;
+            }
+        }
+        addr = re;
+    }
+    if (!achou) logline("scan_cam: nenhuma");
+}
+
+
+static uintptr_t gAd[16];
+static float gM[16][12];
+static int gN = 0;
+
+void c_game::probe_once(uintptr_t w) const {
+    logline("probe: --- inicio ---");
+    auto fabs2 = [](float v) { return v < 0.f ? -v : v; };
+    const uintptr_t r1 = mem->read<uintptr_t>(w + 0x18);
+    const uintptr_t e1 = mem->read<uintptr_t>(r1 + 0x20);
+    const uintptr_t K = 0x07253B61E41Full;
+    const uintptr_t d1 = e1 ^ K;
+    uintptr_t hdr[4]{};
+    if (ReadProcessMemory(mem->proc, (LPCVOID)d1, hdr, sizeof(hdr), nullptr))
+        logline("probe: d1=0x%p hdr=%p %p %p %p", (void*)d1, (void*)hdr[0], (void*)hdr[1], (void*)hdr[2], (void*)hdr[3]);
+    const bool segundo = gN > 0;
+
+    auto orto = [&](const float* f, size_t i) -> bool {
+        float n0 = f[i]*f[i] + f[i+1]*f[i+1] + f[i+2]*f[i+2];
+        float n1 = f[i+4]*f[i+4] + f[i+5]*f[i+5] + f[i+6]*f[i+6];
+        float n2 = f[i+8]*f[i+8] + f[i+9]*f[i+9] + f[i+10]*f[i+10];
+        if (fabs2(n0 - 1.f) > 0.05f || fabs2(n1 - 1.f) > 0.05f || fabs2(n2 - 1.f) > 0.05f) return false;
+        float d01 = f[i]*f[i+4] + f[i+1]*f[i+5] + f[i+2]*f[i+6];
+        float d02 = f[i]*f[i+8] + f[i+1]*f[i+9] + f[i+2]*f[i+10];
+        float d12 = f[i+4]*f[i+8] + f[i+5]*f[i+9] + f[i+6]*f[i+10];
+        return fabs2(d01) < 0.06f && fabs2(d02) < 0.06f && fabs2(d12) < 0.06f;
+    };
+
+    std::vector<uint8_t> buf(1 << 21);
+    size_t total = 0, capa = (size_t)768 << 20;
+    int hits = 0;
+    MEMORY_BASIC_INFORMATION mbi{};
+    uintptr_t addr = 0x10000;
+    while (addr < (uintptr_t)0x7FFFFFFFFFFF && total < capa && hits < 16) {
+        if (!VirtualQueryEx(mem->proc, (LPCVOID)addr, &mbi, sizeof(mbi))) break;
+        uintptr_t rb = (uintptr_t)mbi.BaseAddress, re = rb + mbi.RegionSize;
+        if (re <= addr) break;
+        bool serve = mbi.State == MEM_COMMIT && !(mbi.Protect & PAGE_GUARD) && mbi.Type == MEM_PRIVATE &&
+            (mbi.Protect & (PAGE_READWRITE | PAGE_WRITECOPY | PAGE_EXECUTE_READWRITE)) != 0;
+        if (serve) {
+            uintptr_t s = addr, e = re;
+            while (s < e && total < capa && hits < 16) {
+                size_t want = (size_t)std::min<uintptr_t>(sizeof(buf), e - s);
+                SIZE_T g = 0;
+                if (ReadProcessMemory(mem->proc, (LPCVOID)s, buf.data(), want, &g) && g >= 0x40) {
+                    total += g;
+                    const float* f = reinterpret_cast<const float*>(buf.data());
+                    size_t nf = g / 4;
+                    for (size_t i = 0; i + 0x10 <= nf && hits < 16; ++i) {
+                        if (fabs2(f[i + 15] - 1.f) > 0.02f) continue;
+                        bool A = fabs2(f[i + 3]) > 20.f && fabs2(f[i + 7]) > 20.f && fabs2(f[i + 11]) > 20.f;
+                        if (!A) continue;
+                        if (fabs2(f[i + 12]) > 20.f) continue;
+                        if (!orto(f, i)) continue;
+                        if (fabs2(f[i + 3]) > 100000.f || fabs2(f[i + 7]) > 100000.f || fabs2(f[i + 11]) > 100000.f) continue;
+                        uintptr_t m = s + i * 4;
+                        float dmax = -1.f;
+                        if (segundo) {
+                            for (int t = 0; t < gN; ++t) {
+                                if (gAd[t] != m) continue;
+                                for (int k = 0; k < 12; ++k) {
+                                    float d = fabs2(f[i + (k / 3) * 4 + (k % 3)] - gM[t][k]);
+                                    if (d > dmax) dmax = d;
+                                }
+                                break;
+                            }
+                        }
+                        uintptr_t vt[3]{};
+                        ReadProcessMemory(mem->proc, (LPCVOID)(m - 0x30), vt, sizeof(vt), nullptr);
+                        logline("probe: VM 0x%p pos=%.1f %.1f %.1f esc=%.3f nivel=%d dmax=%.3f vt=%p %p %p",
+                            (void*)m, f[i + 3], f[i + 7], f[i + 11], f[i + 12],
+                            (int)(fabs2(f[i + 5]) > 0.999f), dmax, (void*)vt[0], (void*)vt[1], (void*)vt[2]);
+                        if (hits < 16) {
+                            gAd[hits] = m;
+                            for (int k = 0; k < 12; ++k) gM[hits][k] = f[i + (k / 3) * 4 + (k % 3)];
+                        }
+                        std::vector<uint8_t> cb(0x300);
+                        SIZE_T g2 = 0;
+                        if (ReadProcessMemory(mem->proc, (LPCVOID)(m - 0x100), cb.data(), cb.size(), &g2) && g2 >= 0x200) {
+                            const float* cf = reinterpret_cast<const float*>(cb.data());
+                            const int32_t* ci = reinterpret_cast<const int32_t*>(cb.data());
+                            size_t cn = g2 / 4;
+                            long ult = -999;
+                            for (size_t k = 0; k + 1 < cn; ++k) {
+                                long off = (long)(k * 4) - 0x100;
+                                float a = cf[k], c2 = cf[k + 1];
+                                if (a > 45.f && a < 110.f && off > ult + 8) { logline("probe:   FOVf %+ld %.2f", off, a); ult = off; }
+                                if (a > 320.f && a < 7680.f && c2 > 200.f && c2 < 4320.f && fabs2(a / c2 - 1.777f) < 0.35f)
+                                    logline("probe:   DIMf %+ld %.0fx%.0f", off, a, c2);
+                                if (ci[k] > 45 && ci[k] < 110 && off > ult + 8) { logline("probe:   FOVi %+ld %d", off, ci[k]); ult = off; }
+                                if (ci[k] > 320 && ci[k] < 7680 && ci[k + 1] > 200 && ci[k + 1] < 4320 &&
+                                    fabs2((float)ci[k] / ci[k + 1] - 1.777f) < 0.35f)
+                                    logline("probe:   DIMi %+ld %dx%d", off, ci[k], ci[k + 1]);
+                            }
+                        }
+                        ++hits;
+                    }
+                }
+                s += want;
+            }
+        }
+        addr = re;
+    }
+    if (segundo) gN = 0; else gN = hits;
+    logline("probe: fim hits=%d segundo=%d bytes=%zu", hits, (int)segundo, total);
+    logline("probe: --- fim ---");
+}
+
+
+static int g_espn = 0;
+static float g_esp[64][5];
+
+void c_game::esp(uintptr_t) const {
+    static uintptr_t cam = 0;
+    static int miss = 0;
+
+    auto q = [&](uintptr_t a) -> uintptr_t { uintptr_t v = 0; ReadProcessMemory(mem->proc, (LPCVOID)a, &v, 8, nullptr); return v; };
+    auto i32 = [&](uintptr_t a) -> std::int32_t { std::int32_t v = 0; ReadProcessMemory(mem->proc, (LPCVOID)a, &v, 4, nullptr); return v; };
+    auto f32 = [&](uintptr_t a) -> float { float v = 0.f; ReadProcessMemory(mem->proc, (LPCVOID)a, &v, 4, nullptr); return v; };
+    auto f3 = [&](uintptr_t a, float* o) { for (int i = 0; i < 3; ++i) o[i] = f32(a + (uintptr_t)i * 4); };
+    auto fin = [](float v) { return v == v && v > -1e7f && v < 1e7f; };
+
+    size_t img = 0;
+    {
+        unsigned char hdr[0x400] = { 0 };
+        if (ReadProcessMemory(mem->proc, (LPCVOID)mem->base, hdr, sizeof(hdr), nullptr) && hdr[0] == 'M' && hdr[1] == 'Z') {
+            std::uint32_t lf = *(std::uint32_t*)(hdr + 0x3C);
+            if (lf + 0x60 < sizeof(hdr)) img = *(std::uint32_t*)(hdr + lf + 0x50);
+        }
+    }
+    if (!img) return;
+
+    if (!cam || miss > 2) {
+        static unsigned char b2[4u << 20];
+        auto sig = [&](const int* p, int n) -> uintptr_t {
+            const size_t CH = (4u << 20) - 64;
+            for (size_t off = 0; off + (size_t)n < img; off += CH) {
+                size_t rd = CH + (size_t)n;
+                if (off + rd > img) rd = img - off;
+                if (!ReadProcessMemory(mem->proc, (LPCVOID)(mem->base + off), b2, rd, nullptr)) continue;
+                for (size_t i = 0; i + (size_t)n <= rd; ++i) {
+                    bool ok = true;
+                    for (int k = 0; k < n; ++k) if (p[k] >= 0 && b2[i + k] != (unsigned char)p[k]) { ok = false; break; }
+                    if (ok) return mem->base + off + i;
+                }
+            }
+            return 0;
+        };
+        const int P_CE[] = { 0x48,0x83,0x79,0x68,0x00,0x74,-1,0x48,0x8B,0x05,-1,-1,-1,-1,0x48,0x8B,0x48,0x58 };
+        uintptr_t sg = sig(P_CE, 18);
+        if (!sg) { ++miss; return; }
+        uintptr_t ce = q(sg + 14 + (std::intptr_t)i32(sg + 10));
+        uintptr_t ig = ce ? q(ce + 0x58) : 0;
+        uintptr_t cp = ig ? q(ig + 0x58) : 0;
+        cam = cp ? q(cp + 0xD88) : 0;
+        if (!cam) { ++miss; return; }
+        miss = 0;
+    }
+
+    float eye[3] = { 0,0,0 }, fw[3] = { 0,0,0 };
+    f3(cam + 0x7C, eye);
+    f3(cam + 0x70, fw);
+    float fl = sqrtf(fw[0]*fw[0] + fw[1]*fw[1] + fw[2]*fw[2]);
+    if (!fin(eye[0]) || fl < 0.3f) { ++miss; return; }
+    fw[0] /= fl; fw[1] /= fl; fw[2] /= fl;
+
+    float fov = f32(cam + 0x1DC);
+    if (fov < 30.f || fov > 140.f) fov = 100.f;
+
+    float rt[3] = { fw[1]*0.f - fw[2]*1.f, fw[2]*0.f - fw[0]*0.f, fw[0]*1.f - fw[1]*0.f };
+    rt[0] = fw[1]*0.f - fw[2]*1.f;
+    rt[1] = fw[2]*0.f - fw[0]*0.f;
+    rt[2] = fw[0]*1.f - fw[1]*0.f;
+    float rl = sqrtf(rt[0]*rt[0] + rt[1]*rt[1] + rt[2]*rt[2]);
+    if (rl < 0.001f) { rt[0] = 1.f; rt[1] = 0.f; rt[2] = 0.f; rl = 1.f; }
+    rt[0] /= rl; rt[1] /= rl; rt[2] /= rl;
+
+    float up[3];
+    up[0] = rt[1]*fw[2] - rt[2]*fw[1];
+    up[1] = rt[2]*fw[0] - rt[0]*fw[2];
+    up[2] = rt[0]*fw[1] - rt[1]*fw[0];
+
+    const float W = 1920.f, H = 1080.f;
+    float th = tanf(fov * 3.14159265f / 360.f);
+    float fxp = (W * 0.5f) / th;
+    float fyp = (H * 0.5f) / th;
+
+    auto w2s = [&](const float* p, float* out) {
+        float dx = p[0]-eye[0], dy = p[1]-eye[1], dz = p[2]-eye[2];
+        float z = dx*fw[0] + dy*fw[1] + dz*fw[2];
+        if (z < 0.2f) return false;
+        float x = dx*rt[0] + dy*rt[1] + dz*rt[2];
+        float y = dx*up[0] + dy*up[1] + dz*up[2];
+        out[0] = W*0.5f + (x/z)*fxp;
+        out[1] = H*0.5f - (y/z)*fyp;
+        return true;
+    };
+
+    const std::uintptr_t LISTAS[3] = { (std::uintptr_t)0x15B41D6DD60, (std::uintptr_t)0x15B597FAD58, (std::uintptr_t)0x15B597FF6D8 };
+    const int PASSOS[3] = { 0x40, 0x30, 0x30 };
+    const int NMAX[3] = { 256, 200, 200 };
+    std::uintptr_t vta = mem->base + 0x5795050;
+
+    g_espn = 0;
+    int vivos = 0;
+    for (int L = 0; L < 3; ++L) {
+        for (int i = 0; i < NMAX[L]; ++i) {
+            uintptr_t e = q(LISTAS[L] + (std::intptr_t)i * PASSOS[L]);
+            if (e < 0x10000) continue;
+            if (q(e) != vta) continue;
+            uintptr_t n1 = q(e + 0x18);
+            if (n1 < 0x10000) continue;
+            float p[3]; f3(n1 + 0x7C, p);
+            if (!fin(p[0]) || !fin(p[1]) || !fin(p[2])) continue;
+            if (p[0] == 0.f && p[2] == 0.f) continue;
+            ++vivos;
+            float dx = p[0]-eye[0], dy = p[1]-eye[1], dz = p[2]-eye[2];
+            float d = sqrtf(dx*dx + dy*dy + dz*dz);
+            if (d < 0.6f || d > 300.f) continue;
+            float base[3] = { p[0], p[1], p[2] };
+            float top[3] = { p[0], p[1] + 1.8f, p[2] };
+            float s1[2], s2[2];
+            if (!w2s(base, s1) || !w2s(top, s2)) continue;
+            float hh = s1[1] - s2[1];
+            if (hh < 4.f || hh > 900.f) continue;
+            float ww = hh * 0.45f;
+            if (g_espn < 64) {
+                g_esp[g_espn][0] = s2[0] - ww*0.5f;
+                g_esp[g_espn][1] = s2[1];
+                g_esp[g_espn][2] = ww;
+                g_esp[g_espn][3] = hh;
+                g_esp[g_espn][4] = d;
+                ++g_espn;
+            }
+        }
+    }
+
+    static ULONGLONG ult = 0;
+    ULONGLONG ag = GetTickCount64();
+    if (ag - ult < 700) return;
+    ult = ag;
+    logline("esp: vivos=%d caixas=%d fov=%.0f eye=%.1f %.1f %.1f", vivos, g_espn, fov, eye[0], eye[1], eye[2]);
+    for (int i = 0; i < g_espn && i < 12; ++i)
+        logline("esp: box %.0f,%.0f %.0fx%.0f d=%.1f", g_esp[i][0], g_esp[i][1], g_esp[i][2], g_esp[i][3], g_esp[i][4]);
+}
+
+
+
+
